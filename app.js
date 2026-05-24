@@ -556,8 +556,10 @@ Explorations in psychedelic, fractal, and spiritual digital illustrations.
     }
   });
 
-  // Focus terminal input if anywhere inside the terminal box is clicked
+  // Focus terminal input if anywhere inside the terminal box is clicked (Desktop only)
   document.getElementById('terminal-container').addEventListener('click', () => {
-    terminalInput.focus();
+    if (window.matchMedia("(hover: hover)").matches) {
+      terminalInput.focus();
+    }
   });
 });
