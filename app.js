@@ -415,7 +415,7 @@ Creative:  Surrealist Digital Art, Interface Motion Design, Branding & UX`,
   └─ Led buying, inventory strategy, and vendor management across complex retail operations.
   └─ Developed structured analytical skills driving backend database schema and logic design.
 • <span class="accent-text">Self-Directed Technical Education</span>
-  └─ Transitioned from a business background to a full-stack engineer through self-study.`,
+  └─ Transitioned from a hospitality background (BHM) to a full-stack engineer through self-study.`,
 
     projects: () => `My Main Creations:
 [1] <span class="accent-text">Solchat.fun</span>: Pay-to-talk decentralized chat platform on Solana.
