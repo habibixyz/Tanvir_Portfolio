@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Tanvir Khan (Imgynaryartt) - Full Stack Developer, Web3 Builder, and Digital Artist. Creator of Sacred Stories, Noor Quran, Vyrm, and Solchat.">
+  <title>Tanvir Khan | Developer & Digital Artist</title>
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;700&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  
+  <!-- Stylesheets -->
+  <script type="module" crossorigin src="/assets/index-DVpphxnP.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-C79tRkRr.css">
+</head>
+<body>
+  <!-- Canvas Background for Particle System -->
+  <canvas id="particle-canvas"></canvas>
+
+  <!-- Custom Scroll Progress Bar -->
+  <div id="scroll-progress"></div>
+
+  <!-- Sticky Header -->
+  <header>
+    <div class="header-container">
+      <a href="#" class="logo" id="header-logo">
+        <span class="logo-accent">&lt;</span>Tanvir<span class="logo-accent"> /&gt;</span>
+      </a>
+      <nav class="nav-menu" id="nav-menu">
+        <a href="#hero" class="nav-link active" id="nav-link-home">Home</a>
+        <a href="#terminal-section" class="nav-link" id="nav-link-terminal">Terminal</a>
+        <a href="#skills" class="nav-link" id="nav-link-skills">Skills</a>
+        <a href="#experience" class="nav-link" id="nav-link-experience">Experience</a>
+        <a href="#projects" class="nav-link" id="nav-link-projects">Projects</a>
+        <a href="#contact" class="nav-link" id="nav-link-contact">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <!-- Floating Theme Selector Trigger -->
+        <button class="theme-toggle-btn" id="theme-menu-toggle" aria-label="Change Accent Color">
+          <i data-lucide="palette"></i>
+        </button>
+        <button class="mobile-menu-toggle" id="mobile-menu-toggle" aria-label="Toggle Menu">
+          <i data-lucide="menu"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Theme Selector Menu (Hidden by default) -->
+  <div class="theme-picker-overlay" id="theme-picker-overlay">
+    <div class="theme-picker-card">
+      <div class="theme-picker-header">
+        <h3>Choose Accent Theme</h3>
+        <button id="theme-picker-close"><i data-lucide="x"></i></button>
+      </div>
+      <div class="theme-options">
+        <button class="theme-option active" data-theme="cyan" style="--btn-color: #06b6d4;">
+          <span class="theme-dot" style="background: #06b6d4;"></span>
+          <span class="theme-label">Cyber Cyan</span>
+        </button>
+        <button class="theme-option" data-theme="purple" style="--btn-color: #a855f7;">
+          <span class="theme-dot" style="background: #a855f7;"></span>
+          <span class="theme-label">Neon Purple</span>
+        </button>
+        <button class="theme-option" data-theme="green" style="--btn-color: #10b981;">
+          <span class="theme-dot" style="background: #10b981;"></span>
+          <span class="theme-label">Emerald Green</span>
+        </button>
+        <button class="theme-option" data-theme="orange" style="--btn-color: #f97316;">
+          <span class="theme-dot" style="background: #f97316;"></span>
+          <span class="theme-label">Sunset Glow</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+      <div class="hero-content">
+        <div class="badge fade-in" id="hero-badge">Founder & Full-Stack Developer</div>
+        <h1 class="hero-title fade-in" id="hero-heading">
+          Hi, I am <span class="accent-text text-glow">Tanvir Khan</span>
+        </h1>
+        <h2 class="hero-subtitle fade-in" id="hero-subheading">
+          I build <span class="typing-text" id="typing-text"></span><span class="typing-cursor">|</span>
+        </h2>
+        <p class="hero-description fade-in" id="hero-desc">
+          A full-stack product builder focused on shipping Web3 ecosystems, AI-assisted development pipelines, and immersive digital sanctuaries. Bringing 8+ years of operations and supply-chain analysis to clean, production-grade applications.
+        </p>
+        <div class="hero-cta fade-in" id="hero-buttons">
+          <a href="#projects" class="btn btn-primary" id="btn-view-projects">
+            <span>Explore Projects</span>
+            <i data-lucide="arrow-right"></i>
+          </a>
+          <a href="#terminal-section" class="btn btn-secondary" id="btn-launch-terminal">
+            <i data-lucide="terminal"></i>
+            <span>Launch CLI</span>
+          </a>
+        </div>
+      </div>
+      <div class="hero-visual fade-in" id="hero-visual-container">
+        <div class="avatar-glow-ring">
+          <div class="avatar-inner">
+            <img src="/assets/profile_avatar-Dqkt2-bK.jpg" alt="Tanvir Khan Portrait" id="profile-avatar-img">
+          </div>
+        </div>
+      </div>
+      <a href="#terminal-section" class="scroll-indicator" id="scroll-indicator" aria-label="Scroll Down">
+        <span class="scroll-mouse">
+          <span class="scroll-wheel"></span>
+        </span>
+      </a>
+    </section>
+
+    <!-- Terminal Section -->
+    <section id="terminal-section" class="terminal-section section-padding">
+      <div class="section-container">
+        <div class="section-header">
+          <span class="section-subtitle">INTERACTIVE SHELL</span>
+          <h2 class="section-title">Developer Terminal</h2>
+          <p class="section-desc">Type commands in the interactive console below to explore my profile details like a terminal shell.</p>
+        </div>
+        
+        <div class="terminal-wrapper" id="terminal-container">
+          <div class="terminal-header">
+            <div class="terminal-buttons">
+              <span class="t-btn close"></span>
+              <span class="t-btn minimize"></span>
+              <span class="t-btn maximize"></span>
+            </div>
+            <div class="terminal-title">tanvir@portfolio:~</div>
+            <div class="terminal-status"><i data-lucide="wifi"></i> <span class="status-text">Connected</span></div>
+          </div>
+          <div class="terminal-body" id="terminal-body">
+            <div class="terminal-output">
+              <p class="terminal-welcome">Welcome to Tanvir's Portfolio Terminal v1.6.0</p>
+              <p class="terminal-welcome-sub">Type <span class="terminal-highlight">help</span> to list all available commands or explore using the links above.</p>
+              <br>
+            </div>
+            <div class="terminal-input-line">
+              <span class="terminal-prompt">tanvir@portfolio:~$</span>
+              <input type="text" id="terminal-input" autocomplete="off" autofocus spellcheck="false" aria-label="Terminal input command">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills-section section-padding">
+      <div class="section-container">
+        <div class="section-header">
+          <span class="section-subtitle">MY EXPERTISE</span>
+          <h2 class="section-title">Tech Stack & Skills</h2>
+          <p class="section-desc">A deep dive into the technologies, blockchain environments, and tools I use to bring ideas to life.</p>
+        </div>
+
+        <div class="skills-grid">
+          <!-- Card 1: Frontend & Design -->
+          <div class="skill-card glow-card" id="skill-card-frontend">
+            <div class="skill-card-header">
+              <div class="skill-icon-container">
+                <i data-lucide="layout"></i>
+              </div>
+              <h3>Frontend & Creative Art</h3>
+            </div>
+            <div class="skill-list">
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span>HTML5 / CSS3 / ES6+ JavaScript</span>
+                  <span>95%</span>
+                </div>
+                <div class="skill-progress-bar"><span style="width: 95%;"></span></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span>React.js / Next.js / Tailwind CSS</span>
+                  <span>92%</span>
+                </div>
+                <div class="skill-progress-bar"><span style="width: 92%;"></span></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span>Digital Art & Psychedelic Designs</span>
+                  <span>90%</span>
+                </div>
+                <div class="skill-progress-bar"><span style="width: 90%;"></span></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span>UI/UX & Premium Animations</span>
+                  <span>88%</span>
+                </div>
+                <div class="skill-progress-bar"><span style="width: 88%;"></span></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 2: Web3 & Smart Contracts -->
+          <div class="skill-card glow-card" id="skill-card-backend">
+            <div class="skill-card-header">
+              <div class="skill-icon-container">
+                <i data-lucide="cpu"></i>
+              </div>
+              <h3>Web3 & Decentralization</h3>
+            </div>
+            <div class="skill-list">
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span>Solidity / Ethereum (MegaETH)</span>
+                  <span>85%</span>
+                </div>
+                <div class="skill-progress-bar"><span style="width: 85%;"></span></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span>Solana Web3 / Smart Contracts / Wallet</span>
+                  <span>88%</span>
+                </div>
+                <div class="skill-progress-bar"><span style="width: 88%;"></span></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span>Onchain Integrations & Smart Contracts</span>
+                  <span>82%</span>
+                </div>
+                <div class="skill-progress-bar"><span style="width: 82%;"></span></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span>WebSockets & Real-time Feeds</span>
+                  <span>85%</span>
+                </div>
+                <div class="skill-progress-bar"><span style="width: 85%;"></span></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 3: Backend & AI -->
+          <div class="skill-card glow-card" id="skill-card-aidevops">
+            <div class="skill-card-header">
+              <div class="skill-icon-container">
+                <i data-lucide="server"></i>
+              </div>
+              <h3>Backend & AI Services</h3>
+            </div>
+            <div class="skill-list">
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span>Node.js / Express / Edge Functions</span>
+                  <span>90%</span>
+                </div>
+                <div class="skill-progress-bar"><span style="width: 90%;"></span></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span>AI Agents / LLMs (Gemini, Llama)</span>
+                  <span>88%</span>
+                </div>
+                <div class="skill-progress-bar"><span style="width: 88%;"></span></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span>PostgreSQL / MongoDB / Supabase</span>
+                  <span>85%</span>
+                </div>
+                <div class="skill-progress-bar"><span style="width: 85%;"></span></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span>AI Dev workflows (Claude, Gemini, Antigravity)</span>
+                  <span>92%</span>
+                </div>
+                <div class="skill-progress-bar"><span style="width: 92%;"></span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="experience-section section-padding">
+      <div class="section-container">
+        <div class="section-header">
+          <span class="section-subtitle">WORK PATH</span>
+          <h2 class="section-title">Career Timeline</h2>
+          <p class="section-desc">My professional progression, spanning hands-on technical product development, Web3 systems, and operations management.</p>
+        </div>
+
+        <div class="timeline">
+          <!-- Timeline Item 1 -->
+          <div class="timeline-item glow-card">
+            <div class="timeline-badge"><i data-lucide="code"></i></div>
+            <div class="timeline-date">2024 - Present</div>
+            <div class="timeline-content">
+              <h3>Founder & Full-Stack Developer</h3>
+              <span class="timeline-org">Multiple Projects (Web3, AI, Content)</span>
+              <p>Shipped multiple production applications from concept to market, taking charge of end-to-end design, development, and deployment. Built remote cross-functional teams and iterated rapidly based on user feedback. Architected product lifecycles from ideation to go-to-market.</p>
+              <div class="timeline-highlights">
+                <span><i data-lucide="check-circle-2"></i> Engineered Solchat.fun & VYRM Space</span>
+                <span><i data-lucide="check-circle-2"></i> Created Noor Quran AI Reader & Sacred Stories</span>
+                <span><i data-lucide="check-circle-2"></i> Built e-commerce platform Mirha & Co</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Timeline Item 2 -->
+          <div class="timeline-item glow-card">
+            <div class="timeline-badge"><i data-lucide="trending-up"></i></div>
+            <div class="timeline-date">Operations & Supply Chain (8+ Years)</div>
+            <div class="timeline-content">
+              <h3>Operations & Supply Chain Leader</h3>
+              <span class="timeline-org">Retail & Inventory Strategy</span>
+              <p>Led retail buying, inventory strategy, and vendor management across complex supply chains. Developed a rigorous analytical mindset and deep problem-solving skills that seamlessly translate to technical architecture and product thinking. Managed cross-functional stakeholders and optimized operations for efficiency and growth.</p>
+            </div>
+          </div>
+
+          <!-- Timeline Item 3 -->
+          <div class="timeline-item glow-card">
+            <div class="timeline-badge"><i data-lucide="graduation-cap"></i></div>
+            <div class="timeline-date">Self-Directed Learning</div>
+            <div class="timeline-content">
+              <h3>Self-Directed Technical Education</h3>
+              <span class="timeline-org">Full-Stack Development & Web3</span>
+              <p>Transitioned from a non-technical business background to a full-stack engineer through intensive self-learning. Passionate about emerging technologies including Web3 protocols, AI agent automation, and real-time architectures. Active in learning in public and sharing development progress. Graduated with a BBM degree.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects-section section-padding">
+      <div class="section-container">
+        <div class="section-header">
+          <span class="section-subtitle">RECENT CREATIONS</span>
+          <h2 class="section-title">Featured Projects</h2>
+          <p class="section-desc">A curated showcase of libraries, on-chain networks, e-commerce storefronts, and digital art collections I've engineered.</p>
+        </div>
+
+        <div class="project-filters">
+          <button class="filter-btn active" data-filter="all" id="filter-btn-all">All</button>
+          <button class="filter-btn" data-filter="web3" id="filter-btn-web3">Web3 & Blockchain</button>
+          <button class="filter-btn" data-filter="ai" id="filter-btn-ai">AI & Libraries</button>
+          <button class="filter-btn" data-filter="web" id="filter-btn-web">E-Commerce & Literature</button>
+          <button class="filter-btn" data-filter="creative" id="filter-btn-creative">Creative Art</button>
+        </div>
+
+        <div class="projects-grid" id="projects-grid">
+          <!-- Project 1: Solchat -->
+          <div class="project-card glow-card" data-category="web3" id="project-card-solchat">
+            <div class="project-image">
+              <img src="/assets/project_solchat-rRtCgxkj.png" alt="Solchat application preview">
+              <div class="project-overlay">
+                <a href="https://solchat.fun" target="_blank" class="project-icon-link" aria-label="View Live Project"><i data-lucide="external-link"></i></a>
+              </div>
+            </div>
+            <div class="project-info">
+              <div class="project-tags">
+                <span class="tag">React</span>
+                <span class="tag">Solana Web3</span>
+                <span class="tag">Supabase</span>
+              </div>
+              <h3>Solchat.fun</h3>
+              <p>Engineered a pay-to-talk global chat platform on Solana with real-time messaging, wallet-based identity integration, and Solana program interactions.</p>
+              <div class="project-links-mobile">
+                <a href="https://solchat.fun" target="_blank" class="mobile-project-link"><i data-lucide="external-link"></i> Live Site</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 2: VYRM -->
+          <div class="project-card glow-card" data-category="web3" id="project-card-vyrm">
+            <div class="project-image">
+              <img src="/assets/project_vyrm-BSIeBikv.png" alt="VYRM Null Network visualization">
+              <div class="project-overlay">
+                <a href="https://vyrm.space" target="_blank" class="project-icon-link" aria-label="View Live Project"><i data-lucide="external-link"></i></a>
+              </div>
+            </div>
+            <div class="project-info">
+              <div class="project-tags">
+                <span class="tag">MegaETH</span>
+                <span class="tag">AI Agents</span>
+                <span class="tag">On-Chain Identity</span>
+              </div>
+              <h3>VYRM Space</h3>
+              <p>An experimental Web3-native ecosystem exploring AI agents, autonomous economies, on-chain identity systems, and emergent coordination primitives on MegaETH.</p>
+              <div class="project-links-mobile">
+                <a href="https://vyrm.space" target="_blank" class="mobile-project-link"><i data-lucide="external-link"></i> Live Site</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 3: Noor Quran -->
+          <div class="project-card glow-card" data-category="ai" id="project-card-quran">
+            <div class="project-image">
+              <img src="/assets/project_quran-CQm-uPf6.png" alt="Noor Quran web application mockup">
+              <div class="project-overlay">
+                <a href="https://quranonbase.vercel.app/" target="_blank" class="project-icon-link" aria-label="View Live Project"><i data-lucide="external-link"></i></a>
+              </div>
+            </div>
+            <div class="project-info">
+              <div class="project-tags">
+                <span class="tag">React</span>
+                <span class="tag">AI Semantic Search</span>
+                <span class="tag">Audio Recitations</span>
+              </div>
+              <h3>Noor Quran Reader</h3>
+              <p>An elegant, distraction-free reading experience with translation controls, audio recitation, and advanced semantic AI search to explore Quranic topics.</p>
+              <div class="project-links-mobile">
+                <a href="https://quranonbase.vercel.app/" target="_blank" class="mobile-project-link"><i data-lucide="external-link"></i> Live Site</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 4: Sacred Stories -->
+          <div class="project-card glow-card" data-category="web" id="project-card-story">
+            <div class="project-image">
+              <img src="/assets/project_story-DYINgNow.png" alt="Sacred Stories reading interface mockup">
+              <div class="project-overlay">
+                <a href="https://sacred-story.netlify.app/" target="_blank" class="project-icon-link" aria-label="View Live Project"><i data-lucide="external-link"></i></a>
+              </div>
+            </div>
+            <div class="project-info">
+              <div class="project-tags">
+                <span class="tag">HTML5/CSS3</span>
+                <span class="tag">Dharmic Literature</span>
+                <span class="tag">Sanctuary Reader</span>
+              </div>
+              <h3>Sacred Stories Library</h3>
+              <p>A digital sanctuary for ancient Dharmic scriptures. Featuring translations, Sanskrit verses, and premium reading configurations for unabridged scriptures like Mahabharata, Ramayana, and Vedas.</p>
+              <div class="project-links-mobile">
+                <a href="https://sacred-story.netlify.app/" target="_blank" class="mobile-project-link"><i data-lucide="external-link"></i> Live Site</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 5: ABSCONDED Book -->
+          <div class="project-card glow-card" data-category="web" id="project-card-absconded">
+            <div class="project-image">
+              <img src="/assets/project_absconded-CBk_28w-.png" alt="Absconded book cover and reader mockup">
+              <div class="project-overlay">
+                <a href="https://absconded.vercel.app/" target="_blank" class="project-icon-link" aria-label="View Live Project"><i data-lucide="external-link"></i></a>
+              </div>
+            </div>
+            <div class="project-info">
+              <div class="project-tags">
+                <span class="tag">Literature</span>
+                <span class="tag">Developer Biography</span>
+                <span class="tag">Web Design</span>
+              </div>
+              <h3>ABSCONDED</h3>
+              <p>A digital book charting "A Builder's Evolution" by Tanvir. Narrating lessons, development challenges, and growth experiences in the modern tech landscape.</p>
+              <div class="project-links-mobile">
+                <a href="https://absconded.vercel.app/" target="_blank" class="mobile-project-link"><i data-lucide="external-link"></i> Read Book</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 6: Mirha & Co -->
+          <div class="project-card glow-card" data-category="web" id="project-card-mirha">
+            <div class="project-image">
+              <img src="/assets/project_mirha-Dlu8orGe.png" alt="Mirha & Co e-commerce storefront mockup">
+              <div class="project-overlay">
+                <a href="https://www.mirhaandco.com" target="_blank" class="project-icon-link" aria-label="View Live Project"><i data-lucide="external-link"></i></a>
+              </div>
+            </div>
+            <div class="project-info">
+              <div class="project-tags">
+                <span class="tag">E-Commerce</span>
+                <span class="tag">Next.js Shop</span>
+                <span class="tag">Wellness & Beauty</span>
+              </div>
+              <h3>Mirha & Co. Shop</h3>
+              <p>A premium online shopping platform for beauty and wellness, custom built to showcase organic products with natural minimalist branding.</p>
+              <div class="project-links-mobile">
+                <a href="https://www.mirhaandco.com" target="_blank" class="mobile-project-link"><i data-lucide="external-link"></i> Live Shop</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 7: iMGYNARYARTT Collections -->
+          <div class="project-card glow-card" data-category="creative" id="project-card-art">
+            <div class="project-image">
+              <img src="/assets/project_art-BvhGfFq4.png" alt="Psychedelic digital art piece preview">
+              <div class="project-overlay">
+                <a href="https://objkt.com/users/tz2SF6mdtUdojQbNhYXgcBPNXC47BNsQx6RF" target="_blank" class="project-icon-link" aria-label="View OBJKT Collection"><i data-lucide="external-link"></i></a>
+              </div>
+            </div>
+            <div class="project-info">
+              <div class="project-tags">
+                <span class="tag">NFT Editions</span>
+                <span class="tag">Zora</span>
+                <span class="tag">OBJKT Art</span>
+              </div>
+              <h3>iMGYNARYARTT Artworks</h3>
+              <p>Psychedelic digital artworks exploring deep surreal patterns, fractal portals, and spiritual imagery minted as digital collectibles across Zora, Foundation, and Tezos via OBJKT.</p>
+              <div class="project-links-mobile">
+                <a href="https://objkt.com/users/tz2SF6mdtUdojQbNhYXgcBPNXC47BNsQx6RF" target="_blank" class="mobile-project-link"><i data-lucide="external-link"></i> OBJKT Art</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section section-padding">
+      <div class="section-container">
+        <div class="section-header">
+          <span class="section-subtitle">GET IN TOUCH</span>
+          <h2 class="section-title">Let's Connect</h2>
+          <p class="section-desc">Have an interesting project, Web3 integration, or collaborative opportunity? Reach out directly via email or follow my social channels.</p>
+        </div>
+
+        <div class="contact-wrapper">
+          <div class="contact-methods">
+            <div class="contact-method-card glow-card">
+              <div class="method-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-mail"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+              </div>
+              <div class="method-details">
+                <h4>Email</h4>
+                <a href="mailto:tanizcoldz@gmail.com">tanizcoldz@gmail.com</a>
+              </div>
+            </div>
+
+            <div class="contact-method-card glow-card">
+              <div class="method-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-linkedin"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+              </div>
+              <div class="method-details">
+                <h4>LinkedIn</h4>
+                <a href="https://www.linkedin.com/in/tanvir-khan-849b003a6/" target="_blank">tanvir-khan-849b003a6</a>
+              </div>
+            </div>
+
+            <div class="contact-method-card glow-card">
+              <div class="method-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-globe"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg>
+              </div>
+              <div class="method-details">
+                <h4>Location</h4>
+                <p>Mumbai, India (Open to Remote)</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="social-links-container">
+            <h3>Social Networks & Platforms</h3>
+            <div class="social-icons">
+              <a href="https://x.com/Ritmir11" target="_blank" class="social-btn" aria-label="Twitter">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-twitter"><path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z"/></svg>
+              </a>
+              <a href="https://github.com/habibixyz" target="_blank" class="social-btn" aria-label="GitHub">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-github"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+              </a>
+              <a href="https://www.linkedin.com/in/tanvir-khan-849b003a6/" target="_blank" class="social-btn" aria-label="LinkedIn">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-linkedin"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+              </a>
+              <a href="https://youtube.com/channel/UCFaxUxBajWCZH05aGV6bhow" target="_blank" class="social-btn" aria-label="YouTube">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-youtube"><path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17z"/><path d="m10 15 5-3-5-3z"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-container">
+      <p class="copyright">&copy; 2026 Tanvir Khan. All rights reserved.</p>
+      <p class="footer-design">Designed & Built with <i data-lucide="heart" class="heart-icon"></i> and Vanilla Tech Stack</p>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+</body>
+</html>
