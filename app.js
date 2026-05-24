@@ -407,15 +407,19 @@ Backend:   Node.js, Express, Python, FastAPI, PostgreSQL, MongoDB, Supabase
 AI Stack:  AI Agents, LLMs (Gemini, Llama), workflows (Claude, Gemini, Antigravity AI)
 Creative:  Surrealist Digital Art, Interface Motion Design, Branding & UX`,
 
-    experience: () => `Professional Career Timeline:
-• <span class="accent-text">Founder & Full-Stack Developer</span> (2024 - Present)
-  └─ Shipped multiple production apps (Solchat, VYRM, Noor Quran, Sacred Stories, Mirha & Co)
-  └─ Led concept, design, Solidity smart contracts, React/Next.js frontends, and deployments.
-• <span class="accent-text">Operations & Supply Chain Leader</span> (8+ Years)
-  └─ Led buying, inventory strategy, and vendor management across complex retail operations.
-  └─ Developed structured analytical skills driving backend database schema and logic design.
-• <span class="accent-text">Self-Directed Technical Education</span>
-  └─ Transitioned from a hospitality background (BHM) to a full-stack engineer through self-study.`,
+    experience: () => `Professional Experience:
+• [2024-Pres] <span class="accent-text">Founder & Full-Stack Developer</span> (Independent Projects)
+  └─ Shipped Solchat.fun, VYRM Space, Noor Quran, Sacred Stories, Mirha & Co.
+• [2022-Pres] <span class="accent-text">Independent Consultant</span> (Web3 & Digital Assets)
+  └─ Analyzed digital asset market cycles, Web3 sentiment, and token launches.
+• [2019-2022] <span class="accent-text">Senior Executive - Sourcing & Brand Mgmt</span> at Nykaa Retail
+  └─ Managed category operations, pricing/vendor negotiations for MAC, Kama Ayurveda, etc.
+  └─ Maintained >95% fill rates, optimized replenishment, and managed custom ERP integrations.
+• [2017-2019] <span class="accent-text">Category Executive - Personal Care</span> at VS Omnitrade
+  └─ Handled e-retail category operations using Vinculum ERP; optimized replenishment.
+• [2013-2017] <span class="accent-text">Retail Merchandiser & Ops</span> (Damul, Future Retail, Godrej)
+  └─ Coordinated international logistics, purchase order processing, and store operations.
+• [2009-2012] <span class="accent-text">Bachelor of Hospitality (BHM)</span> at AIHMCT, Mumbai`,
 
     projects: () => `My Main Creations:
 [1] <span class="accent-text">Solchat.fun</span>: Pay-to-talk decentralized chat platform on Solana.
