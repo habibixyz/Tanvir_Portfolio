@@ -146,9 +146,10 @@ document.addEventListener('DOMContentLoaded', () => {
   /* --- HERO TYPING ANIMATION --- */
   const typingText = document.getElementById('typing-text');
   const phrases = [
+    'interactive Uniswap V4 hooks.',
+    'real-time AI sports engines.',
     'spiritual text sanctuaries.',
     'low-latency Web3 networks.',
-    'gorgeous e-commerce shops.',
     'psychedelic digital art portals.'
   ];
   let phraseIndex = 0;
@@ -183,116 +184,267 @@ document.addEventListener('DOMContentLoaded', () => {
 
   typeEffect();
 
-  /* --- BACKGROUND CANVAS PARTICLES --- */
+  /* --- BACKGROUND CANVAS PARTICLES (THREE.JS WITH 2D FALLBACK) --- */
   const canvas = document.getElementById('particle-canvas');
-  const ctx = canvas.getContext('2d');
-
-  let particlesArray = [];
-  const numberOfParticles = 75;
-  let mouse = {
-    x: null,
-    y: null,
-    radius: 120
+  let threeInitialized = false;
+  let particleMaterial, lineMaterial;
+  
+  const createCircleTexture = (colorHex) => {
+    const matCanvas = document.createElement('canvas');
+    matCanvas.width = 16;
+    matCanvas.height = 16;
+    const matCtx = matCanvas.getContext('2d');
+    const gradient = matCtx.createRadialGradient(8, 8, 0, 8, 8, 8);
+    gradient.addColorStop(0, 'rgba(255,255,255,1)');
+    gradient.addColorStop(0.3, colorHex);
+    gradient.addColorStop(1, 'rgba(0,0,0,0)');
+    matCtx.fillStyle = gradient;
+    matCtx.fillRect(0, 0, 16, 16);
+    return new THREE.CanvasTexture(matCanvas);
   };
 
-  window.addEventListener('mousemove', (e) => {
-    mouse.x = e.x;
-    mouse.y = e.y;
-  });
+  try {
+    if (typeof THREE !== 'undefined') {
+      const scene = new THREE.Scene();
+      const camera = new THREE.PerspectiveCamera(60, window.innerWidth / window.innerHeight, 0.1, 1000);
+      camera.position.z = 250;
 
-  window.addEventListener('mouseout', () => {
-    mouse.x = null;
-    mouse.y = null;
-  });
+      const renderer = new THREE.WebGLRenderer({
+        canvas: canvas,
+        alpha: true,
+        antialias: true
+      });
+      renderer.setSize(window.innerWidth, window.innerHeight);
+      renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
 
-  const resizeCanvas = () => {
-    canvas.width = window.innerWidth;
-    canvas.height = window.innerHeight;
-  };
-  window.addEventListener('resize', resizeCanvas);
-  resizeCanvas();
+      // Particles setup
+      const particleCount = 130;
+      const particleGeometry = new THREE.BufferGeometry();
+      const positions = new Float32Array(particleCount * 3);
+      const velocities = [];
+      const range = 400;
 
-  class Particle {
-    constructor() {
-      this.x = Math.random() * canvas.width;
-      this.y = Math.random() * canvas.height;
-      this.radius = Math.random() * 2 + 1;
-      this.dx = (Math.random() - 0.5) * 0.4;
-      this.dy = (Math.random() - 0.5) * 0.4;
-    }
+      for (let i = 0; i < particleCount; i++) {
+        positions[i * 3] = (Math.random() - 0.5) * range;
+        positions[i * 3 + 1] = (Math.random() - 0.5) * range;
+        positions[i * 3 + 2] = (Math.random() - 0.5) * range;
 
-    draw() {
-      ctx.beginPath();
-      ctx.arc(this.x, this.y, this.radius, 0, Math.PI * 2, false);
-      ctx.fillStyle = themeColors[activeTheme].accent;
-      ctx.shadowBlur = 5;
-      ctx.shadowColor = themeColors[activeTheme].accent;
-      ctx.fill();
-      ctx.shadowBlur = 0; // Reset shadow for lines
-    }
-
-    update() {
-      // Bounce off walls
-      if (this.x > canvas.width || this.x < 0) this.dx = -this.dx;
-      if (this.y > canvas.height || this.y < 0) this.dy = -this.dy;
-
-      // Mouse interactive push/pull
-      if (mouse.x !== null && mouse.y !== null) {
-        let diffX = mouse.x - this.x;
-        let diffY = mouse.y - this.y;
-        let distance = Math.sqrt(diffX * diffX + diffY * diffY);
-        
-        if (distance < mouse.radius) {
-          const force = (mouse.radius - distance) / mouse.radius;
-          this.x -= diffX / distance * force * 1.5;
-          this.y -= diffY / distance * force * 1.5;
-        }
+        velocities.push({
+          x: (Math.random() - 0.5) * 0.3,
+          y: (Math.random() - 0.5) * 0.3,
+          z: (Math.random() - 0.5) * 0.3
+        });
       }
 
-      this.x += this.dx;
-      this.y += this.dy;
-      this.draw();
+      particleGeometry.setAttribute('position', new THREE.BufferAttribute(positions, 3));
+
+      let currentHexColor = themeColors[activeTheme].accent;
+      particleMaterial = new THREE.PointsMaterial({
+        size: 5,
+        map: createCircleTexture(currentHexColor),
+        transparent: true,
+        blending: THREE.AdditiveBlending,
+        depthWrite: false
+      });
+
+      const particles = new THREE.Points(particleGeometry, particleMaterial);
+      scene.add(particles);
+
+      // Line connections
+      const lineGeometry = new THREE.BufferGeometry();
+      lineMaterial = new THREE.LineBasicMaterial({
+        color: new THREE.Color(currentHexColor),
+        transparent: true,
+        opacity: 0.15,
+        blending: THREE.AdditiveBlending
+      });
+
+      const lines = new THREE.LineSegments(lineGeometry, lineMaterial);
+      scene.add(lines);
+
+      // Mouse interactivity
+      let targetMouseX = 0;
+      let targetMouseY = 0;
+      let mouseX = 0;
+      let mouseY = 0;
+
+      window.addEventListener('mousemove', (e) => {
+        targetMouseX = (e.clientX - window.innerWidth / 2) * 0.18;
+        targetMouseY = (e.clientY - window.innerHeight / 2) * 0.18;
+      });
+
+      window.addEventListener('resize', () => {
+        camera.aspect = window.innerWidth / window.innerHeight;
+        camera.updateProjectionMatrix();
+        renderer.setSize(window.innerWidth, window.innerHeight);
+      });
+
+      const clock = new THREE.Clock();
+
+      const animateThree = () => {
+        requestAnimationFrame(animateThree);
+        const delta = clock.getDelta();
+
+        // Update positions
+        const posAttr = particleGeometry.attributes.position;
+        const posArray = posAttr.array;
+
+        for (let i = 0; i < particleCount; i++) {
+          const idx = i * 3;
+          posArray[idx] += velocities[i].x;
+          posArray[idx + 1] += velocities[i].y;
+          posArray[idx + 2] += velocities[i].z;
+
+          // Boundary bounce
+          if (Math.abs(posArray[idx]) > range / 2) velocities[i].x *= -1;
+          if (Math.abs(posArray[idx + 1]) > range / 2) velocities[i].y *= -1;
+          if (Math.abs(posArray[idx + 2]) > range / 2) velocities[i].z *= -1;
+        }
+        posAttr.needsUpdate = true;
+
+        // Dynamic lines
+        const linePositions = [];
+        const maxDist = 70;
+
+        for (let i = 0; i < particleCount; i++) {
+          const p1 = { x: posArray[i * 3], y: posArray[i * 3 + 1], z: posArray[i * 3 + 2] };
+          for (let j = i + 1; j < particleCount; j++) {
+            const p2 = { x: posArray[j * 3], y: posArray[j * 3 + 1], z: posArray[j * 3 + 2] };
+            const dist = Math.sqrt((p1.x - p2.x) ** 2 + (p1.y - p2.y) ** 2 + (p1.z - p2.z) ** 2);
+            if (dist < maxDist) {
+              linePositions.push(p1.x, p1.y, p1.z);
+              linePositions.push(p2.x, p2.y, p2.z);
+            }
+          }
+        }
+
+        lineGeometry.setAttribute('position', new THREE.Float32BufferAttribute(linePositions, 3));
+        lineGeometry.attributes.position.needsUpdate = true;
+
+        // Camera lerp
+        mouseX += (targetMouseX - mouseX) * 0.05;
+        mouseY += (targetMouseY - mouseY) * 0.05;
+        camera.position.x = mouseX;
+        camera.position.y = -mouseY;
+        camera.lookAt(scene.position);
+
+        // System rotation
+        particles.rotation.y += 0.04 * delta;
+        particles.rotation.x += 0.02 * delta;
+        lines.rotation.y = particles.rotation.y;
+        lines.rotation.x = particles.rotation.x;
+
+        renderer.render(scene, camera);
+      };
+
+      animateThree();
+      threeInitialized = true;
     }
+  } catch (err) {
+    console.warn('Three.js failed to initialize, falling back to 2D canvas:', err);
   }
 
-  const initParticles = () => {
-    particlesArray = [];
-    for (let i = 0; i < numberOfParticles; i++) {
-      particlesArray.push(new Particle());
-    }
-  };
+  // Fallback 2D Canvas code:
+  if (!threeInitialized) {
+    const ctx = canvas.getContext('2d');
+    let particlesArray = [];
+    const numberOfParticles = 75;
+    let mouse = { x: null, y: null, radius: 120 };
 
-  const connectParticles = () => {
-    let opacity = 1;
-    for (let a = 0; a < particlesArray.length; a++) {
-      for (let b = a; b < particlesArray.length; b++) {
-        let dist = ((particlesArray[a].x - particlesArray[b].x) * (particlesArray[a].x - particlesArray[b].x))
-                 + ((particlesArray[a].y - particlesArray[b].y) * (particlesArray[a].y - particlesArray[b].y));
-        
-        if (dist < (canvas.width / 8) * (canvas.height / 8)) {
-          opacity = 1 - (dist / 12000);
-          ctx.strokeStyle = `rgba(${themeColors[activeTheme].rgb}, ${opacity * 0.15})`;
-          ctx.lineWidth = 1;
-          ctx.beginPath();
-          ctx.moveTo(particlesArray[a].x, particlesArray[a].y);
-          ctx.lineTo(particlesArray[b].x, particlesArray[b].y);
-          ctx.stroke();
+    window.addEventListener('mousemove', (e) => {
+      mouse.x = e.x;
+      mouse.y = e.y;
+    });
+
+    window.addEventListener('mouseout', () => {
+      mouse.x = null;
+      mouse.y = null;
+    });
+
+    const resizeCanvas = () => {
+      canvas.width = window.innerWidth;
+      canvas.height = window.innerHeight;
+    };
+    window.addEventListener('resize', resizeCanvas);
+    resizeCanvas();
+
+    class Particle {
+      constructor() {
+        this.x = Math.random() * canvas.width;
+        this.y = Math.random() * canvas.height;
+        this.radius = Math.random() * 2 + 1;
+        this.dx = (Math.random() - 0.5) * 0.4;
+        this.dy = (Math.random() - 0.5) * 0.4;
+      }
+
+      draw() {
+        ctx.beginPath();
+        ctx.arc(this.x, this.y, this.radius, 0, Math.PI * 2, false);
+        ctx.fillStyle = themeColors[activeTheme].accent;
+        ctx.shadowBlur = 5;
+        ctx.shadowColor = themeColors[activeTheme].accent;
+        ctx.fill();
+        ctx.shadowBlur = 0;
+      }
+
+      update() {
+        if (this.x > canvas.width || this.x < 0) this.dx = -this.dx;
+        if (this.y > canvas.height || this.y < 0) this.dy = -this.dy;
+
+        if (mouse.x !== null && mouse.y !== null) {
+          let diffX = mouse.x - this.x;
+          let diffY = mouse.y - this.y;
+          let distance = Math.sqrt(diffX * diffX + diffY * diffY);
+          if (distance < mouse.radius) {
+            const force = (mouse.radius - distance) / mouse.radius;
+            this.x -= diffX / distance * force * 1.5;
+            this.y -= diffY / distance * force * 1.5;
+          }
         }
+        this.x += this.dx;
+        this.y += this.dy;
+        this.draw();
       }
     }
-  };
 
-  const animateParticles = () => {
-    ctx.clearRect(0, 0, canvas.width, canvas.height);
-    for (let i = 0; i < particlesArray.length; i++) {
-      particlesArray[i].update();
-    }
-    connectParticles();
-    requestAnimationFrame(animateParticles);
-  };
+    const initParticles = () => {
+      particlesArray = [];
+      for (let i = 0; i < numberOfParticles; i++) {
+        particlesArray.push(new Particle());
+      }
+    };
 
-  initParticles();
-  animateParticles();
+    const connectParticles = () => {
+      let opacity = 1;
+      for (let a = 0; a < particlesArray.length; a++) {
+        for (let b = a; b < particlesArray.length; b++) {
+          let dist = ((particlesArray[a].x - particlesArray[b].x) * (particlesArray[a].x - particlesArray[b].x))
+                   + ((particlesArray[a].y - particlesArray[b].y) * (particlesArray[a].y - particlesArray[b].y));
+          if (dist < (canvas.width / 8) * (canvas.height / 8)) {
+            opacity = 1 - (dist / 12000);
+            ctx.strokeStyle = `rgba(${themeColors[activeTheme].rgb}, ${opacity * 0.15})`;
+            ctx.lineWidth = 1;
+            ctx.beginPath();
+            ctx.moveTo(particlesArray[a].x, particlesArray[a].y);
+            ctx.lineTo(particlesArray[b].x, particlesArray[b].y);
+            ctx.stroke();
+          }
+        }
+      }
+    };
+
+    const animateParticles = () => {
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+      for (let i = 0; i < particlesArray.length; i++) {
+        particlesArray[i].update();
+      }
+      connectParticles();
+      requestAnimationFrame(animateParticles);
+    };
+
+    initParticles();
+    animateParticles();
+  }
 
   /* --- DYNAMIC THEME SELECTOR --- */
   const themeToggle = document.getElementById('theme-menu-toggle');
@@ -334,6 +486,13 @@ document.addEventListener('DOMContentLoaded', () => {
     if (avatarRing) {
       avatarRing.style.background = `linear-gradient(135deg, ${colors.accent}, transparent, ${colors.accent})`;
       avatarRing.style.boxShadow = `0 0 40px ${colors.glow}`;
+    }
+
+    // Dynamic Three.js Material updates
+    if (threeInitialized && typeof THREE !== 'undefined' && lineMaterial && particleMaterial) {
+      lineMaterial.color.set(colors.accent);
+      particleMaterial.map = createCircleTexture(colors.accent);
+      particleMaterial.needsUpdate = true;
     }
   };
 
@@ -396,22 +555,23 @@ document.addEventListener('DOMContentLoaded', () => {
   <span class="accent-text">clear</span>     - Empties the console outputs`,
 
     about: () => `I'm Tanvir Khan (Imgynaryartt), a Web3 builder, full stack developer, and digital artist.
-I specialize in creating immersive digital spaces. I bridge modern tech stack features with classical
+I specialize in building low-latency, AI-augmented Web3 applications. From Uniswap V4 hook prediction 
+jackpots to high-throughput neural score engines, I bridge state-of-the-art tech features with classical
 spiritual literature, building reader platforms, low-latency node networks, and surrealist artworks.
 I bring 8+ years of operations and supply-chain analysis to clean, production-grade applications.
 Type <span class="accent-text">experience</span> to see my career history or <span class="accent-text">projects</span> to see my active creations.`,
 
     skills: () => `Frontend:  React, Next.js, ES6 JavaScript, HTML5/CSS3, TypeScript, TailwindCSS
-Web3:      Solidity, MegaETH networks, Solana integration, Ethers.js, WebSockets
-Backend:   Node.js, Express, Python, FastAPI, PostgreSQL, MongoDB, Supabase
+Web3:      Solidity, Uniswap V4 Hooks, OKX X Layer, MegaETH networks, Solana integration, Ethers.js
+Backend:   Node.js, Express, Socket.IO, Redis, PostgreSQL, Prisma ORM, MongoDB, Supabase
 AI Stack:  AI Agents, LLMs (Gemini, Llama), workflows (Claude, Gemini, Antigravity AI)
 Creative:  Surrealist Digital Art, Interface Motion Design, Branding & UX`,
 
     experience: () => `Professional Experience:
 • [2024-Pres] <span class="accent-text">Founder & Full-Stack Developer</span> (Independent Projects)
-  └─ Shipped Solchat.fun, VYRM Space, Noor Quran, Sacred Stories, Mirha & Co.
+  └─ Shipped GoalRush (V4 Hook & Jackpot), GoalRush Football Engine, Solchat.fun, VYRM Space, Noor Quran.
 • [2022-Pres] <span class="accent-text">Independent Consultant</span> (Web3 & Digital Assets)
-  └─ Analyzed digital asset market cycles, Web3 sentiment, and token launches.
+  └─ Modelled digital asset market cycles, Web3 sentiment, and token launches.
 • [2019-2022] <span class="accent-text">Senior Executive - Sourcing & Brand Mgmt</span> at Nykaa Retail
   └─ Managed category operations, pricing/vendor negotiations for MAC, Kama Ayurveda, etc.
   └─ Maintained >95% fill rates, optimized replenishment, and managed custom ERP integrations.
@@ -422,17 +582,21 @@ Creative:  Surrealist Digital Art, Interface Motion Design, Branding & UX`,
 • [2009-2012] <span class="accent-text">Bachelor of Hospitality (BHM)</span> at AIHMCT, Mumbai`,
 
     projects: () => `My Main Creations:
-[1] <span class="accent-text">Solchat.fun</span>: Pay-to-talk decentralized chat platform on Solana.
+[1] <span class="accent-text">GoalRush V4 Hook</span>: Uniswap V4 hook with sports prediction jackpot & swap fee rebate.
+    └─ Demo link: <a href="https://goalrush.fun" target="_blank" class="accent-text">goalrush.fun</a>
+[2] <span class="accent-text">GoalRush Football Engine</span>: Real-time football statistics, live sockets & AI match analysis.
+    └─ Repository: <a href="https://gitlab.com/tanizcoldz/tanvir_works" target="_blank" class="accent-text">gitlab.com/tanizcoldz/tanvir_works</a>
+[3] <span class="accent-text">Solchat.fun</span>: Pay-to-talk decentralized chat platform on Solana.
     └─ Space link: <a href="https://solchat.fun" target="_blank" class="accent-text">solchat.fun</a>
-[2] <span class="accent-text">VYRM (Null Network)</span>: Low-latency node operations built on MegaETH.
+[4] <span class="accent-text">VYRM (Null Network)</span>: Low-latency node operations built on MegaETH.
     └─ Space link: <a href="https://vyrm.space" target="_blank" class="accent-text">vyrm.space</a>
-[3] <span class="accent-text">Noor Quran Reader</span>: High-fidelity Quran reader featuring semantic AI searches.
+[5] <span class="accent-text">Noor Quran Reader</span>: High-fidelity Quran reader featuring semantic AI searches.
     └─ Reader link: <a href="https://quranonbase.vercel.app/" target="_blank" class="accent-text">quranonbase.vercel.app</a>
-[4] <span class="accent-text">Sacred Stories</span>: Unabridged digital sanctuary for classical Dharmic scripture.
+[6] <span class="accent-text">Sacred Stories</span>: Unabridged digital sanctuary for classical Dharmic scripture.
     └─ Library link: <a href="https://sacred-story.netlify.app/" target="_blank" class="accent-text">sacred-story.netlify.app</a>
-[5] <span class="accent-text">ABSCONDED Book</span>: 'A Builder's Evolution' - developer logs and philosophy book.
+[7] <span class="accent-text">ABSCONDED Book</span>: 'A Builder's Evolution' - developer logs and philosophy book.
     └─ Reading link: <a href="https://absconded.vercel.app/" target="_blank" class="accent-text">absconded.vercel.app</a>
-[6] <span class="accent-text">Mirha & Co. Shop</span>: E-commerce wellness storefront displaying organic products.
+[8] <span class="accent-text">Mirha & Co. Shop</span>: E-commerce wellness storefront displaying organic products.
     └─ Store link: <a href="https://www.mirhaandco.com" target="_blank" class="accent-text">mirhaandco.com</a>`,
 
     art: () => `iMGYNARYARTT Digital Collectibles:
@@ -442,10 +606,11 @@ Explorations in psychedelic, fractal, and spiritual digital illustrations.
 • YouTube:       <a href="https://youtube.com/channel/UCFaxUxBajWCZH05aGV6bhow" target="_blank" class="accent-text">Psychedelic animations channel</a>`,
 
     contact: () => `Contact Details:
-• Email:      <span class="accent-text">tanizcoldz@gmail.com</span>
-• GitHub:     <a href="https://github.com/habibixyz" target="_blank" class="accent-text">github.com/habibixyz</a>
-• LinkedIn:   <a href="https://www.linkedin.com/in/tanvir-khan-849b003a6/" target="_blank" class="accent-text">linkedin.com/in/tanvir-khan</a>
-• Twitter:    <a href="https://x.com/Ritmir11" target="_blank" class="accent-text">x.com/Ritmir11</a>`,
+• GitLab (Active): <a href="https://gitlab.com/tanizcoldz" target="_blank" class="accent-text">gitlab.com/tanizcoldz</a>
+• GitHub (Flagged):<a href="https://github.com/habibixyz" target="_blank" style="text-decoration: line-through; opacity: 0.6;">github.com/habibixyz</a> (Flagged - Use GitLab)
+• Email:           <span class="accent-text">tanizcoldz@gmail.com</span>
+• LinkedIn:        <a href="https://www.linkedin.com/in/tanvir-khan-849b003a6/" target="_blank" class="accent-text">linkedin.com/in/tanvir-khan</a>
+• Twitter:         <a href="https://x.com/Ritmir11" target="_blank" class="accent-text">x.com/Ritmir11</a>`,
 
     clear: () => {
       terminalOutput.innerHTML = '';
