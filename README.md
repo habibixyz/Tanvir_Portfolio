@@ -1,93 +1,76 @@
-# Tanvir_works
+# Tanvir Khan | Web3, Full-Stack & AI Developer Portfolio
 
+Welcome to my personal developer repository! This space showcases my active software projects, decentralized protocols, real-time engines, and digital art creations.
 
+---
 
-## Getting started
+## 🛠️ Tech Stack & Expertise
 
-To make it easy for you to get started with GitLab, here's a list of recommended next steps.
+- **Frontend**: React, Next.js, ES6 JavaScript, HTML5/CSS3, TypeScript, TailwindCSS, Three.js
+- **Web3 & DeFi**: Solidity, Uniswap V4 Hooks, OKX X Layer, MegaETH networks, Solana Integration, WebSockets, Ethers.js
+- **Backend & DB**: Node.js, Express, Socket.IO, Redis, PostgreSQL, Prisma ORM, MongoDB, Supabase
+- **AI Stack**: AI Agents, LLM pipelines (Gemini, Llama), workflows (Claude, Gemini, Antigravity AI)
+- **Creative & Design**: Surrealist Digital Art, Interface Motion Design, Branding & UX
 
-Already a pro? Just edit this README.md and make it your own. Want to make it easy? [Use the template at the bottom](#editing-this-readme)!
+---
 
-## Add your files
+## 🚀 Featured Projects
 
-* [Create](https://docs.gitlab.com/user/project/repository/web_editor/#create-a-file) or [upload](https://docs.gitlab.com/user/project/repository/web_editor/#upload-a-file) files
-* [Add files using the command line](https://docs.gitlab.com/topics/git/add_files/#add-files-to-a-git-repository) or push an existing Git repository with the following command:
+### 1. GoalRush — Uniswap V4 Hook & Jackpot Protocol
+* **Description**: A gamified Uniswap V4 hook custom-built for the OKX X Layer. Diverts a 0.1% fee into a swap volume jackpot for correct sports predictions and offers a 5% chance of a 100% fee rebate.
+* **Stack**: Solidity, Uniswap V4, X Layer, Hardhat, React, Ethers.js
+* **Links**: 
+  - [Live dApp Demo](https://goalrush.fun)
+  - [GitLab Code Repository](https://gitlab.com/tanizcoldz/tanvir_works)
 
-```
-cd existing_repo
-git remote add origin https://gitlab.com/tanizcoldz/tanvir_works.git
-git branch -M main
-git push -uf origin main
-```
+### 2. GoalRush Live Football Intelligence Engine
+* **Description**: A real-time football intelligence platform powered by live data ingestion and AI match analysis. Integrates a match collector, a WebSocket server, and an AI agent generating tactical insights.
+* **Stack**: Next.js, Node.js, PostgreSQL, Redis, Socket.IO, Prisma ORM, OpenAI API
+* **Links**:
+  - [GitLab Code Repository](https://gitlab.com/tanizcoldz/tanvir_works)
 
-## Integrate with your tools
+### 3. Solchat.fun
+* **Description**: A pay-to-talk global chat platform on Solana with real-time messaging, wallet-based identity integration, and Solana program interactions.
+* **Stack**: React, Solana Web3.js, Supabase, Tailwind CSS
+* **Links**:
+  - [Live Web Platform](https://solchat.fun)
 
-* [Set up project integrations](https://gitlab.com/tanizcoldz/tanvir_works/-/settings/integrations)
+### 4. VYRM (Null Network)
+* **Description**: An experimental Web3-native ecosystem exploring AI agents, autonomous economies, on-chain identity systems, and emergent coordination primitives on MegaETH.
+* **Stack**: React, MegaETH SDK, Node.js, AI Agents
+* **Links**:
+  - [Live Site](https://vyrm.space)
 
-## Collaborate with your team
+### 5. Noor Quran Reader
+* **Description**: An elegant, distraction-free reading experience with translation controls, audio recitation, and advanced semantic AI search to explore Quranic topics.
+* **Stack**: React, Tailwind CSS, AI Semantic Search Embeddings, Web Audio
+* **Links**:
+  - [Live Reader App](https://quranonbase.vercel.app/)
 
-* [Invite team members and collaborators](https://docs.gitlab.com/user/project/members/)
-* [Create a new merge request](https://docs.gitlab.com/user/project/merge_requests/creating_merge_requests/)
-* [Automatically close issues from merge requests](https://docs.gitlab.com/user/project/issues/managing_issues/#closing-issues-automatically)
-* [Enable merge request approvals](https://docs.gitlab.com/user/project/merge_requests/approvals/)
-* [Set auto-merge](https://docs.gitlab.com/user/project/merge_requests/auto_merge/)
+### 6. Sacred Stories
+* **Description**: An unabridged digital sanctuary for classical Dharmic scriptures (Mahabharata, Ramayana, Puranas, Upanishads) with optimized indexing.
+* **Stack**: React, Tailwind CSS, Netlify Hosting
+* **Links**:
+  - [Live Library App](https://sacred-story.netlify.app/)
 
-## Test and Deploy
+### 7. ABSCONDED Book
+* **Description**: 'A Builder's Evolution' — developer logs, essays, and philosophy book.
+* **Stack**: Next.js, Markdown
+* **Links**:
+  - [Live Book Reader](https://absconded.vercel.app/)
 
-Use the built-in continuous integration in GitLab.
+### 8. Mirha & Co. Shop
+* **Description**: E-commerce wellness storefront displaying organic products with integrated cart and checkouts.
+* **Stack**: React, Tailwind CSS, Stripe Payments
+* **Links**:
+  - [Live Storefront](https://www.mirhaandco.com)
 
-* [Get started with GitLab CI/CD](https://docs.gitlab.com/ci/quick_start/)
-* [Analyze your code for known vulnerabilities with Static Application Security Testing (SAST)](https://docs.gitlab.com/user/application_security/sast/)
-* [Deploy to Kubernetes, Amazon EC2, or Amazon ECS using Auto Deploy](https://docs.gitlab.com/topics/autodevops/requirements/)
-* [Use pull-based deployments for improved Kubernetes management](https://docs.gitlab.com/user/clusters/agent/)
-* [Set up protected environments](https://docs.gitlab.com/ci/environments/protected_environments/)
+---
 
-***
+## 📬 Contact & Networks
 
-# Editing this README
-
-When you're ready to make this README your own, just edit this file and use the handy template below (or feel free to structure it however you want - this is just a starting point!). Thanks to [makeareadme.com](https://www.makeareadme.com/) for this template.
-
-## Suggestions for a good README
-
-Every project is different, so consider which of these sections apply to yours. The sections used in the template are suggestions for most open source projects. Also keep in mind that while a README can be too long and detailed, too long is better than too short. If you think your README is too long, consider utilizing another form of documentation rather than cutting out information.
-
-## Name
-Choose a self-explaining name for your project.
-
-## Description
-Let people know what your project can do specifically. Provide context and add a link to any reference visitors might be unfamiliar with. A list of Features or a Background subsection can also be added here. If there are alternatives to your project, this is a good place to list differentiating factors.
-
-## Badges
-On some READMEs, you may see small images that convey metadata, such as whether or not all the tests are passing for the project. You can use Shields to add some to your README. Many services also have instructions for adding a badge.
-
-## Visuals
-Depending on what you are making, it can be a good idea to include screenshots or even a video (you'll frequently see GIFs rather than actual videos). Tools like ttygif can help, but check out Asciinema for a more sophisticated method.
-
-## Installation
-Within a particular ecosystem, there may be a common way of installing things, such as using Yarn, NuGet, or Homebrew. However, consider the possibility that whoever is reading your README is a novice and would like more guidance. Listing specific steps helps remove ambiguity and gets people to using your project as quickly as possible. If it only runs in a specific context like a particular programming language version or operating system or has dependencies that have to be installed manually, also add a Requirements subsection.
-
-## Usage
-Use examples liberally, and show the expected output if you can. It's helpful to have inline the smallest example of usage that you can demonstrate, while providing links to more sophisticated examples if they are too long to reasonably include in the README.
-
-## Support
-Tell people where they can go to for help. It can be any combination of an issue tracker, a chat room, an email address, etc.
-
-## Roadmap
-If you have ideas for releases in the future, it is a good idea to list them in the README.
-
-## Contributing
-State if you are open to contributions and what your requirements are for accepting them.
-
-For people who want to make changes to your project, it's helpful to have some documentation on how to get started. Perhaps there is a script that they should run or some environment variables that they need to set. Make these steps explicit. These instructions could also be useful to your future self.
-
-You can also document commands to lint the code or run tests. These steps help to ensure high code quality and reduce the likelihood that the changes inadvertently break something. Having instructions for running tests is especially helpful if it requires external setup, such as starting a Selenium server for testing in a browser.
-
-## Authors and acknowledgment
-Show your appreciation to those who have contributed to the project.
-
-## License
-For open source projects, say how it is licensed.
-
-## Project status
-If you have run out of energy or time for your project, put a note at the top of the README saying that development has slowed down or stopped completely. Someone may choose to fork your project or volunteer to step in as a maintainer or owner, allowing your project to keep going. You can also make an explicit request for maintainers.
+* **GitLab (Active)**: [gitlab.com/tanizcoldz](https://gitlab.com/tanizcoldz) (Use this for active repositories)
+* **GitHub (Flagged)**: ~~[github.com/habibixyz](https://github.com/habibixyz)~~ (GitHub profile is flagged, repositories are migrated here)
+* **Email**: [tanizcoldz@gmail.com](mailto:tanizcoldz@gmail.com)
+* **LinkedIn**: [linkedin.com/in/tanvir-khan](https://www.linkedin.com/in/tanvir-khan-849b003a6/)
+* **Twitter/X**: [x.com/Ritmir11](https://x.com/Ritmir11)
