@@ -516,8 +516,8 @@ document.addEventListener('DOMContentLoaded', () => {
       const filter = btn.getAttribute('data-filter');
 
       projectCards.forEach(card => {
-        const category = card.getAttribute('data-category');
-        if (filter === 'all' || category === filter) {
+        const categories = (card.getAttribute('data-category') || '').split(' ');
+        if (filter === 'all' || categories.includes(filter)) {
           card.style.display = 'flex';
           setTimeout(() => {
             card.style.opacity = '1';
@@ -582,21 +582,21 @@ Creative:  Surrealist Digital Art, Interface Motion Design, Branding & UX`,
 • [2009-2012] <span class="accent-text">Bachelor of Hospitality (BHM)</span> at AIHMCT, Mumbai`,
 
     projects: () => `My Main Creations:
-[1] <span class="accent-text">GoalRush V4 Hook</span>: Uniswap V4 hook with sports prediction jackpot & swap fee rebate.
-    └─ Demo link: <a href="https://goalrush.fun" target="_blank" class="accent-text">goalrush.fun</a>
-[2] <span class="accent-text">GoalRush Football Engine</span>: Real-time football statistics, live sockets & AI match analysis.
-    └─ Repository: <a href="https://gitlab.com/tanizcoldz/tanvir_works" target="_blank" class="accent-text">gitlab.com/tanizcoldz/tanvir_works</a>
-[3] <span class="accent-text">Solchat.fun</span>: Pay-to-talk decentralized chat platform on Solana.
+[1] <span class="accent-text">GoalRush Ecosystem</span>: Unified Web3 prediction jackpot hook & real-time AI football engine.
+    ├─ Demo link:   <a href="https://goalrush.fun" target="_blank" class="accent-text">goalrush.fun</a>
+    ├─ Hook Repo:   <a href="https://gitlab.com/tanizcoldz/goal-rush" target="_blank" class="accent-text">gitlab.com/tanizcoldz/goal-rush</a>
+    └─ Engine Repo: <a href="https://gitlab.com/tanizcoldz/goal-rush/-/tree/main/football-engine" target="_blank" class="accent-text">gitlab.com/tanizcoldz/goal-rush (Engine)</a>
+[2] <span class="accent-text">Solchat.fun</span>: Pay-to-talk decentralized chat platform on Solana.
     └─ Space link: <a href="https://solchat.fun" target="_blank" class="accent-text">solchat.fun</a>
-[4] <span class="accent-text">VYRM (Null Network)</span>: Low-latency node operations built on MegaETH.
+[3] <span class="accent-text">VYRM (Null Network)</span>: Low-latency node operations built on MegaETH.
     └─ Space link: <a href="https://vyrm.space" target="_blank" class="accent-text">vyrm.space</a>
-[5] <span class="accent-text">Noor Quran Reader</span>: High-fidelity Quran reader featuring semantic AI searches.
+[4] <span class="accent-text">Noor Quran Reader</span>: High-fidelity Quran reader featuring semantic AI searches.
     └─ Reader link: <a href="https://quranonbase.vercel.app/" target="_blank" class="accent-text">quranonbase.vercel.app</a>
-[6] <span class="accent-text">Sacred Stories</span>: Unabridged digital sanctuary for classical Dharmic scripture.
+[5] <span class="accent-text">Sacred Stories</span>: Unabridged digital sanctuary for classical Dharmic scripture.
     └─ Library link: <a href="https://sacred-story.netlify.app/" target="_blank" class="accent-text">sacred-story.netlify.app</a>
-[7] <span class="accent-text">ABSCONDED Book</span>: 'A Builder's Evolution' - developer logs and philosophy book.
+[6] <span class="accent-text">ABSCONDED Book</span>: 'A Builder's Evolution' - developer logs and philosophy book.
     └─ Reading link: <a href="https://absconded.vercel.app/" target="_blank" class="accent-text">absconded.vercel.app</a>
-[8] <span class="accent-text">Mirha & Co. Shop</span>: E-commerce wellness storefront displaying organic products.
+[7] <span class="accent-text">Mirha & Co. Shop</span>: E-commerce wellness storefront displaying organic products.
     └─ Store link: <a href="https://www.mirhaandco.com" target="_blank" class="accent-text">mirhaandco.com</a>`,
 
     art: () => `iMGYNARYARTT Digital Collectibles:

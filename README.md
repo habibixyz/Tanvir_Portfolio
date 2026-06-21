@@ -16,50 +16,45 @@ Welcome to my personal developer repository! This space showcases my active soft
 
 ## 🚀 Featured Projects
 
-### 1. GoalRush — Uniswap V4 Hook & Jackpot Protocol
-* **Description**: A gamified Uniswap V4 hook custom-built for the OKX X Layer. Diverts a 0.1% fee into a swap volume jackpot for correct sports predictions and offers a 5% chance of a 100% fee rebate.
-* **Stack**: Solidity, Uniswap V4, X Layer, Hardhat, React, Ethers.js
+### 1. GoalRush Ecosystem (Hook & Football Engine)
+* **Description**: A Web3 & AI sports prediction ecosystem. Features a gamified Uniswap V4 swap fee rebate/jackpot hook custom-built for the OKX X Layer, backed by a real-time football intelligence engine powered by live data feeds, WebSockets, and AI tactical match insights.
+* **Stack**: Solidity, Uniswap V4, Hardhat, React, Next.js, Node.js, PostgreSQL, Socket.IO, AI Agents
 * **Links**: 
   - [Live dApp Demo](https://goalrush.fun)
-  - [GitLab Code Repository](https://gitlab.com/tanizcoldz/tanvir_works)
+  - [GitLab Hook & Frontend Code](https://gitlab.com/tanizcoldz/goal-rush)
+  - [GitLab Football Engine Code](https://gitlab.com/tanizcoldz/goal-rush/-/tree/main/football-engine)
 
-### 2. GoalRush Live Football Intelligence Engine
-* **Description**: A real-time football intelligence platform powered by live data ingestion and AI match analysis. Integrates a match collector, a WebSocket server, and an AI agent generating tactical insights.
-* **Stack**: Next.js, Node.js, PostgreSQL, Redis, Socket.IO, Prisma ORM, OpenAI API
-* **Links**:
-  - [GitLab Code Repository](https://gitlab.com/tanizcoldz/tanvir_works)
-
-### 3. Solchat.fun
+### 2. Solchat.fun
 * **Description**: A pay-to-talk global chat platform on Solana with real-time messaging, wallet-based identity integration, and Solana program interactions.
 * **Stack**: React, Solana Web3.js, Supabase, Tailwind CSS
 * **Links**:
   - [Live Web Platform](https://solchat.fun)
 
-### 4. VYRM (Null Network)
+### 3. VYRM (Null Network)
 * **Description**: An experimental Web3-native ecosystem exploring AI agents, autonomous economies, on-chain identity systems, and emergent coordination primitives on MegaETH.
 * **Stack**: React, MegaETH SDK, Node.js, AI Agents
 * **Links**:
   - [Live Site](https://vyrm.space)
 
-### 5. Noor Quran Reader
+### 4. Noor Quran Reader
 * **Description**: An elegant, distraction-free reading experience with translation controls, audio recitation, and advanced semantic AI search to explore Quranic topics.
 * **Stack**: React, Tailwind CSS, AI Semantic Search Embeddings, Web Audio
 * **Links**:
   - [Live Reader App](https://quranonbase.vercel.app/)
 
-### 6. Sacred Stories
+### 5. Sacred Stories
 * **Description**: An unabridged digital sanctuary for classical Dharmic scriptures (Mahabharata, Ramayana, Puranas, Upanishads) with optimized indexing.
 * **Stack**: React, Tailwind CSS, Netlify Hosting
 * **Links**:
   - [Live Library App](https://sacred-story.netlify.app/)
 
-### 7. ABSCONDED Book
+### 6. ABSCONDED Book
 * **Description**: 'A Builder's Evolution' — developer logs, essays, and philosophy book.
 * **Stack**: Next.js, Markdown
 * **Links**:
   - [Live Book Reader](https://absconded.vercel.app/)
 
-### 8. Mirha & Co. Shop
+### 7. Mirha & Co. Shop
 * **Description**: E-commerce wellness storefront displaying organic products with integrated cart and checkouts.
 * **Stack**: React, Tailwind CSS, Stripe Payments
 * **Links**:
