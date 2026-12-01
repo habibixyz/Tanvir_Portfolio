@@ -1,720 +1,567 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Portfolio of Tanvir Khan (Imgynaryartt) - Full Stack Developer, Web3 Builder, and Digital Artist. Creator of GoalRush Hook & Football Engine, Sacred Stories, Noor Quran, Vyrm, and Solchat.">
-  <meta name="keywords" content="Tanvir Khan, Imgynaryartt, Web3, Full Stack Developer, Solidity, Uniswap V4, Next.js, Node.js, AI Agents, WebSockets, Solana, Tezos, Digital Artist">
+  <meta name="description" content="Tanvir Khan (@habibixyz) — AI-Native Full-Stack Developer & Founder at Mirha & Co. Building with TypeScript, Next.js, React, AI Agents, and Web3.">
   <meta name="author" content="Tanvir Khan">
   <meta name="robots" content="index, follow">
-  <title>Tanvir Khan | Web3 & Full Stack Developer</title>
+  <title>Tanvir Khan — AI-Native Full-Stack Developer</title>
 
-  <!-- Open Graph / Facebook -->
+  <!-- Open Graph -->
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://gitlab.com/tanizcoldz/tanvir_works">
-  <meta property="og:title" content="Tanvir Khan | Web3 & Full Stack Developer">
-  <meta property="og:description" content="Full Stack product builder focused on shipping Web3 ecosystems (GoalRush, Solchat) and AI integrations (Noor Quran, Football Engine).">
-  <meta property="og:image" content="https://gitlab.com/tanizcoldz/tanvir_works/-/raw/main/assets/project_trading.png">
+  <meta property="og:url" content="https://github.com/habibixyz">
+  <meta property="og:title" content="Tanvir Khan — AI-Native Full-Stack Developer">
+  <meta property="og:description" content="AI-Native Full-Stack Developer & Founder at Mirha & Co. Shipping products with TypeScript, Next.js, AI, and Web3.">
+  <meta property="og:image" content="assets/profile_avatar.jpg">
 
   <!-- Twitter -->
-  <meta property="twitter:card" content="summary_large_image">
-  <meta property="twitter:url" content="https://gitlab.com/tanizcoldz/tanvir_works">
-  <meta property="twitter:title" content="Tanvir Khan | Web3 & Full Stack Developer">
-  <meta property="twitter:description" content="Full Stack product builder focused on shipping Web3 ecosystems (GoalRush, Solchat) and AI integrations (Noor Quran, Football Engine).">
-  <meta property="twitter:image" content="https://gitlab.com/tanizcoldz/tanvir_works/-/raw/main/assets/project_trading.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Tanvir Khan — AI-Native Full-Stack Developer">
+  <meta name="twitter:description" content="AI-Native Full-Stack Developer & Founder at Mirha & Co. Shipping products with TypeScript, Next.js, AI, and Web3.">
+  <meta name="twitter:image" content="assets/profile_avatar.jpg">
 
-  <!-- Canonical Link -->
-  <link rel="canonical" href="https://gitlab.com/tanizcoldz/tanvir_works">
-
-  <!-- Schema.org Structured Data (JSON-LD) -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Person",
-    "name": "Tanvir Khan",
-    "alternateName": "Imgynaryartt",
-    "url": "https://gitlab.com/tanizcoldz/tanvir_works",
-    "image": "https://gitlab.com/tanizcoldz/tanvir_works/-/raw/main/assets/profile_avatar.jpg",
-    "sameAs": [
-      "https://gitlab.com/tanizcoldz",
-      "https://x.com/Ritmir11",
-      "https://www.linkedin.com/in/tanvir-khan-849b003a6/"
-    ],
-    "jobTitle": "Web3 & Full Stack Developer",
-    "knowsAbout": [
-      "Solidity",
-      "Uniswap V4",
-      "Next.js",
-      "Node.js",
-      "AI Agents",
-      "WebSockets",
-      "PostgreSQL",
-      "Solana Web3.js"
-    ]
-  }
-  </script>
-
-  <!-- Google Fonts -->
+  <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;700&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-  
-  <!-- Lucide Icons -->
-  <script src="https://unpkg.com/lucide@latest"></script>
-  
-  <!-- Stylesheets -->
-  <script type="module" crossorigin src="/assets/index-D0yY46Sj.js"></script>
-  <link rel="stylesheet" crossorigin href="/assets/index-C79tRkRr.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <script type="module" crossorigin src="/assets/index-BkIjn8l7.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-x0FHFVPC.css">
 </head>
 <body>
-  <!-- Canvas Background for Particle System -->
-  <canvas id="particle-canvas"></canvas>
-
-  <!-- Custom Scroll Progress Bar -->
-  <div id="scroll-progress"></div>
-
-  <!-- Sticky Header -->
-  <header>
-    <div class="header-container">
-      <a href="#" class="logo" id="header-logo">
-        <span class="logo-accent">&lt;</span>Tanvir<span class="logo-accent"> /&gt;</span>
+  <!-- Top Navigation -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Tanvir Khan Home">
+        <span class="brand-name">Tanvir Khan</span>
+        <span class="brand-handle">@habibixyz</span>
       </a>
-      <nav class="nav-menu" id="nav-menu">
-        <a href="#hero" class="nav-link active" id="nav-link-home">Home</a>
-        <a href="#terminal-section" class="nav-link" id="nav-link-terminal">Terminal</a>
-        <a href="#skills" class="nav-link" id="nav-link-skills">Skills</a>
-        <a href="#experience" class="nav-link" id="nav-link-experience">Experience</a>
-        <a href="#projects" class="nav-link" id="nav-link-projects">Projects</a>
-        <a href="#contact" class="nav-link" id="nav-link-contact">Contact</a>
+
+      <nav class="nav-desktop" aria-label="Primary Navigation">
+        <a href="#work" class="nav-link">Work</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#stack" class="nav-link">Stack</a>
+        <a href="#contact" class="nav-link">Contact</a>
       </nav>
-      <div class="header-actions">
-        <!-- Floating Theme Selector Trigger -->
-        <button class="theme-toggle-btn" id="theme-menu-toggle" aria-label="Change Accent Color">
-          <i data-lucide="palette"></i>
+
+      <div class="header-controls">
+        <button type="button" class="icon-btn" id="theme-toggle" aria-label="Toggle color theme" title="Toggle Light/Dark theme">
+          <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2"></path><path d="M12 20v2"></path>
+            <path d="m4.93 4.93 1.41 1.41"></path><path d="m17.66 17.66 1.41 1.41"></path>
+            <path d="M2 12h2"></path><path d="M20 12h2"></path>
+            <path d="m6.34 17.66-1.41 1.41"></path><path d="m19.07 4.93-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+          </svg>
         </button>
-        <button class="mobile-menu-toggle" id="mobile-menu-toggle" aria-label="Toggle Menu">
-          <i data-lucide="menu"></i>
+
+        <button type="button" class="icon-btn mobile-toggle" id="mobile-menu-btn" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <svg class="icon-menu" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="4" x2="20" y1="7" y2="7"></line>
+            <line x1="4" x2="20" y1="17" y2="17"></line>
+          </svg>
+          <svg class="icon-close" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M18 6 6 18"></path>
+            <path d="m6 6 12 12"></path>
+          </svg>
         </button>
       </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobile-drawer" hidden>
+      <nav class="container mobile-nav" aria-label="Mobile Navigation">
+        <a href="#work" class="mobile-nav-link">Work</a>
+        <a href="#experience" class="mobile-nav-link">Experience</a>
+        <a href="#stack" class="mobile-nav-link">Stack</a>
+        <a href="#contact" class="mobile-nav-link">Contact</a>
+      </nav>
     </div>
   </header>
 
-  <!-- Theme Selector Menu (Hidden by default) -->
-  <div class="theme-picker-overlay" id="theme-picker-overlay">
-    <div class="theme-picker-card">
-      <div class="theme-picker-header">
-        <h3>Choose Accent Theme</h3>
-        <button id="theme-picker-close"><i data-lucide="x"></i></button>
-      </div>
-      <div class="theme-options">
-        <button class="theme-option active" data-theme="cyan" style="--btn-color: #06b6d4;">
-          <span class="theme-dot" style="background: #06b6d4;"></span>
-          <span class="theme-label">Cyber Cyan</span>
-        </button>
-        <button class="theme-option" data-theme="purple" style="--btn-color: #a855f7;">
-          <span class="theme-dot" style="background: #a855f7;"></span>
-          <span class="theme-label">Neon Purple</span>
-        </button>
-        <button class="theme-option" data-theme="green" style="--btn-color: #10b981;">
-          <span class="theme-dot" style="background: #10b981;"></span>
-          <span class="theme-label">Emerald Green</span>
-        </button>
-        <button class="theme-option" data-theme="orange" style="--btn-color: #f97316;">
-          <span class="theme-dot" style="background: #f97316;"></span>
-          <span class="theme-label">Sunset Glow</span>
-        </button>
-      </div>
-    </div>
-  </div>
-
-  <main>
+  <main id="top">
     <!-- Hero Section -->
-    <section id="hero" class="hero-section">
-      <div class="hero-content">
-        <div class="badge fade-in" id="hero-badge">Founder & Full-Stack Developer</div>
-        <h1 class="hero-title fade-in" id="hero-heading">
-          Hi, I am <span class="accent-text text-glow">Tanvir Khan</span>
-        </h1>
-        <h2 class="hero-subtitle fade-in" id="hero-subheading">
-          I build <span class="typing-text" id="typing-text"></span><span class="typing-cursor">|</span>
-        </h2>
-        <p class="hero-description fade-in" id="hero-desc">
-          A full-stack product builder focused on shipping Web3 ecosystems, AI-assisted development pipelines, and immersive digital sanctuaries. Bringing 8+ years of operations and supply-chain analysis to clean, production-grade applications.
-        </p>
-        <div class="hero-cta fade-in" id="hero-buttons">
-          <a href="#projects" class="btn btn-primary" id="btn-view-projects">
-            <span>Explore Projects</span>
-            <i data-lucide="arrow-right"></i>
-          </a>
-          <a href="#terminal-section" class="btn btn-secondary" id="btn-launch-terminal">
-            <i data-lucide="terminal"></i>
-            <span>Launch CLI</span>
-          </a>
-        </div>
-      </div>
-      <div class="hero-visual fade-in" id="hero-visual-container">
-        <div class="avatar-glow-ring">
-          <div class="avatar-inner">
-            <img src="/assets/profile_avatar-Dqkt2-bK.jpg" alt="Tanvir Khan Portrait" id="profile-avatar-img">
+    <section class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="meta-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Mumbai, India &middot; Open to Remote</span>
           </div>
-        </div>
-      </div>
-      <a href="#terminal-section" class="scroll-indicator" id="scroll-indicator" aria-label="Scroll Down">
-        <span class="scroll-mouse">
-          <span class="scroll-wheel"></span>
-        </span>
-      </a>
-    </section>
 
-    <!-- Terminal Section -->
-    <section id="terminal-section" class="terminal-section section-padding">
-      <div class="section-container">
-        <div class="section-header">
-          <span class="section-subtitle">INTERACTIVE SHELL</span>
-          <h2 class="section-title">Developer Terminal</h2>
-          <p class="section-desc">Type commands in the interactive console below to explore my profile details like a terminal shell.</p>
+          <h1 class="hero-title">
+            AI-Native Full-Stack Developer &amp; Product Builder.
+          </h1>
+
+          <p class="hero-lead">
+            I'm <strong>Tanvir Khan</strong>, Founder at <a href="https://www.mirhaandco.com/" target="_blank" rel="noopener noreferrer" class="inline-link">Mirha &amp; Co.</a> I build and ship production web applications, autonomous AI agents, and decentralized protocols using TypeScript, Next.js, React, and Solana/EVM.
+          </p>
+
+          <p class="hero-sub">
+            Before transitioning into software engineering, I spent 8+ years in retail buying, brand management, and supply chain operations at companies including Nykaa, VS Omnitrade, Future Retail, and Godrej Nature's Basket.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#work" class="btn btn-primary">Selected Work</a>
+            <a href="https://github.com/habibixyz" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+              GitHub
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"></path><path d="M7 7h10v10"></path></svg>
+            </a>
+            <a href="#contact" class="btn btn-ghost">Get in touch</a>
+          </div>
         </div>
-        
-        <div class="terminal-wrapper" id="terminal-container">
-          <div class="terminal-header">
-            <div class="terminal-buttons">
-              <span class="t-btn close"></span>
-              <span class="t-btn minimize"></span>
-              <span class="t-btn maximize"></span>
-            </div>
-            <div class="terminal-title">tanvir@portfolio:~</div>
-            <div class="terminal-status"><i data-lucide="wifi"></i> <span class="status-text">Connected</span></div>
-          </div>
-          <div class="terminal-body" id="terminal-body">
-            <div class="terminal-output">
-              <p class="terminal-welcome">Welcome to Tanvir's Portfolio Terminal v1.6.0</p>
-              <p class="terminal-welcome-sub">Type <span class="terminal-highlight">help</span> to list all available commands or explore using the links above.</p>
-              <br>
-            </div>
-            <div class="terminal-input-line">
-              <span class="terminal-prompt">tanvir@portfolio:~$</span>
-              <input type="text" id="terminal-input" autocomplete="off" spellcheck="false" aria-label="Terminal input command">
-            </div>
-          </div>
+
+        <div class="hero-portrait-wrap">
+          <figure class="portrait-frame">
+            <img src="/assets/profile_avatar-Dqkt2-bK.jpg" alt="Tanvir Khan" width="320" height="320" loading="eager">
+          </figure>
         </div>
       </div>
     </section>
 
-    <!-- Skills Section -->
-    <section id="skills" class="skills-section section-padding">
-      <div class="section-container">
-        <div class="section-header">
-          <span class="section-subtitle">MY EXPERTISE</span>
-          <h2 class="section-title">Tech Stack & Skills</h2>
-          <p class="section-desc">A deep dive into the technologies, blockchain environments, and tools I use to bring ideas to life.</p>
+    <!-- Selected Work Section -->
+    <section id="work" class="section border-top">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-eyebrow">Selected Work</p>
+            <h2 class="section-title">Shipped Products &amp; Repositories</h2>
+          </div>
+
+          <div class="filter-group" role="tablist" aria-label="Filter projects by category">
+            <button type="button" class="filter-tab active" data-filter="all" role="tab" aria-selected="true">All</button>
+            <button type="button" class="filter-tab" data-filter="ai" role="tab" aria-selected="false">AI &amp; Full-Stack</button>
+            <button type="button" class="filter-tab" data-filter="web3" role="tab" aria-selected="false">Web3 &amp; Protocols</button>
+            <button type="button" class="filter-tab" data-filter="culture" role="tab" aria-selected="false">Reading &amp; Writing</button>
+          </div>
         </div>
 
-        <div class="skills-grid">
-          <!-- Card 1: Frontend & Design -->
-          <div class="skill-card glow-card" id="skill-card-frontend">
-            <div class="skill-card-header">
-              <div class="skill-icon-container">
-                <i data-lucide="layout"></i>
-              </div>
-              <h3>Frontend & Creative Art</h3>
-            </div>
-            <div class="skill-list">
-              <div class="skill-item">
-                <div class="skill-info">
-                  <span>HTML5 / CSS3 / ES6+ JavaScript</span>
-                  <span>95%</span>
-                </div>
-                <div class="skill-progress-bar"><span style="width: 95%;"></span></div>
-              </div>
-              <div class="skill-item">
-                <div class="skill-info">
-                  <span>React.js / Next.js / Tailwind CSS</span>
-                  <span>92%</span>
-                </div>
-                <div class="skill-progress-bar"><span style="width: 92%;"></span></div>
-              </div>
-              <div class="skill-item">
-                <div class="skill-info">
-                  <span>Digital Art & Psychedelic Designs</span>
-                  <span>90%</span>
-                </div>
-                <div class="skill-progress-bar"><span style="width: 90%;"></span></div>
-              </div>
-              <div class="skill-item">
-                <div class="skill-info">
-                  <span>UI/UX & Premium Animations</span>
-                  <span>88%</span>
-                </div>
-                <div class="skill-progress-bar"><span style="width: 88%;"></span></div>
+        <div class="projects-grid" id="projects-grid">
+          <!-- 1. Mirha & Co. -->
+          <article class="project-card" data-category="ai">
+            <div class="project-top">
+              <span class="project-kind">Commerce &amp; AI</span>
+              <div class="project-links">
+                <a href="https://www.mirhaandco.com/" target="_blank" rel="noopener noreferrer" aria-label="Mirha and Co Live Site">
+                  Live
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"></path><path d="M7 7h10v10"></path></svg>
+                </a>
+                <a href="https://github.com/habibixyz/mirha-and-co" target="_blank" rel="noopener noreferrer" aria-label="Mirha and Co Source Code">
+                  Code
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"></path><path d="M7 7h10v10"></path></svg>
+                </a>
               </div>
             </div>
-          </div>
+            <h3 class="project-title">Mirha &amp; Co.</h3>
+            <p class="project-desc">
+              AI-powered beauty and wellness platform focused on personalized skincare education, dynamic product discovery, and algorithmic recommendations.
+            </p>
+            <ul class="tag-list" aria-label="Technologies used">
+              <li>Next.js</li>
+              <li>TypeScript</li>
+              <li>Supabase</li>
+              <li>AI APIs</li>
+            </ul>
+          </article>
 
-          <!-- Card 2: Web3 & Smart Contracts -->
-          <div class="skill-card glow-card" id="skill-card-backend">
-            <div class="skill-card-header">
-              <div class="skill-icon-container">
-                <i data-lucide="cpu"></i>
-              </div>
-              <h3>Web3 & Decentralization</h3>
-            </div>
-            <div class="skill-list">
-              <div class="skill-item">
-                <div class="skill-info">
-                  <span>Solidity / Ethereum (MegaETH)</span>
-                  <span>85%</span>
-                </div>
-                <div class="skill-progress-bar"><span style="width: 85%;"></span></div>
-              </div>
-              <div class="skill-item">
-                <div class="skill-info">
-                  <span>Solana Web3 / Smart Contracts / Wallet</span>
-                  <span>88%</span>
-                </div>
-                <div class="skill-progress-bar"><span style="width: 88%;"></span></div>
-              </div>
-              <div class="skill-item">
-                <div class="skill-info">
-                  <span>Onchain Integrations & Smart Contracts</span>
-                  <span>82%</span>
-                </div>
-                <div class="skill-progress-bar"><span style="width: 82%;"></span></div>
-              </div>
-              <div class="skill-item">
-                <div class="skill-info">
-                  <span>WebSockets & Real-time Feeds</span>
-                  <span>85%</span>
-                </div>
-                <div class="skill-progress-bar"><span style="width: 85%;"></span></div>
+          <!-- 2. Trinity World News -->
+          <article class="project-card" data-category="ai">
+            <div class="project-top">
+              <span class="project-kind">Real-Time Intelligence</span>
+              <div class="project-links">
+                <a href="https://trinity-news.vercel.app" target="_blank" rel="noopener noreferrer" aria-label="Trinity World News Live Site">
+                  Live
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"></path><path d="M7 7h10v10"></path></svg>
+                </a>
+                <a href="https://github.com/habibixyz/trinity-news" target="_blank" rel="noopener noreferrer" aria-label="Trinity World News Source Code">
+                  Code
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"></path><path d="M7 7h10v10"></path></svg>
+                </a>
               </div>
             </div>
-          </div>
+            <h3 class="project-title">Trinity World News</h3>
+            <p class="project-desc">
+              Real-time AI-powered global news intelligence cockpit featuring 3D globe visualization, live market feeds, radio audio streams, and automated synthesis.
+            </p>
+            <ul class="tag-list" aria-label="Technologies used">
+              <li>JavaScript</li>
+              <li>Three.js</li>
+              <li>AI Copilot</li>
+              <li>Audio Engine</li>
+            </ul>
+          </article>
 
-          <!-- Card 3: Backend & AI -->
-          <div class="skill-card glow-card" id="skill-card-aidevops">
-            <div class="skill-card-header">
-              <div class="skill-icon-container">
-                <i data-lucide="server"></i>
-              </div>
-              <h3>Backend & AI Services</h3>
-            </div>
-            <div class="skill-list">
-              <div class="skill-item">
-                <div class="skill-info">
-                  <span>Node.js / Express / Edge Functions</span>
-                  <span>90%</span>
-                </div>
-                <div class="skill-progress-bar"><span style="width: 90%;"></span></div>
-              </div>
-              <div class="skill-item">
-                <div class="skill-info">
-                  <span>AI Agents / LLMs (Gemini, Llama)</span>
-                  <span>88%</span>
-                </div>
-                <div class="skill-progress-bar"><span style="width: 88%;"></span></div>
-              </div>
-              <div class="skill-item">
-                <div class="skill-info">
-                  <span>PostgreSQL / MongoDB / Supabase</span>
-                  <span>85%</span>
-                </div>
-                <div class="skill-progress-bar"><span style="width: 85%;"></span></div>
-              </div>
-              <div class="skill-item">
-                <div class="skill-info">
-                  <span>AI Dev workflows (Claude, Gemini, Antigravity)</span>
-                  <span>92%</span>
-                </div>
-                <div class="skill-progress-bar"><span style="width: 92%;"></span></div>
+          <!-- 3. Barakah AI Agent -->
+          <article class="project-card" data-category="ai">
+            <div class="project-top">
+              <span class="project-kind">Autonomous Agent</span>
+              <div class="project-links">
+                <a href="https://github.com/habibixyz/barakah-ai-agent" target="_blank" rel="noopener noreferrer" aria-label="Barakah AI Agent Source Code">
+                  Code
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"></path><path d="M7 7h10v10"></path></svg>
+                </a>
               </div>
             </div>
-          </div>
+            <h3 class="project-title">Barakah AI Agent</h3>
+            <p class="project-desc">
+              Autonomous food surplus logistics and redistribution AI agent for Dubai, aligned with Ne'ma 2030 and Dubai Municipality Food Code &sect;3.4 (Dubai Chamber Create AI Agents Championship).
+            </p>
+            <ul class="tag-list" aria-label="Technologies used">
+              <li>AI Agents</li>
+              <li>Logistics</li>
+              <li>Web</li>
+            </ul>
+          </article>
+
+          <!-- 4. Pact Protocol -->
+          <article class="project-card" data-category="web3 ai">
+            <div class="project-top">
+              <span class="project-kind">Agent Infrastructure</span>
+              <div class="project-links">
+                <a href="https://github.com/habibixyz/Pact-Protocol" target="_blank" rel="noopener noreferrer" aria-label="Pact Protocol Source Code">
+                  Code
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"></path><path d="M7 7h10v10"></path></svg>
+                </a>
+              </div>
+            </div>
+            <h3 class="project-title">Pact Protocol</h3>
+            <p class="project-desc">
+              Decentralized service discovery, escrow locking, and SLA slashing primitives designed for autonomous AI agents.
+            </p>
+            <ul class="tag-list" aria-label="Technologies used">
+              <li>TypeScript</li>
+              <li>Escrow Primitives</li>
+              <li>AI Agents</li>
+            </ul>
+          </article>
+
+          <!-- 5. GoalRush -->
+          <article class="project-card" data-category="web3 ai">
+            <div class="project-top">
+              <span class="project-kind">Web3 &amp; Prediction</span>
+              <div class="project-links">
+                <a href="https://goalrush.fun/" target="_blank" rel="noopener noreferrer" aria-label="GoalRush Live Site">
+                  Live
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"></path><path d="M7 7h10v10"></path></svg>
+                </a>
+                <a href="https://github.com/habibixyz/Goal-Rush" target="_blank" rel="noopener noreferrer" aria-label="GoalRush Source Code">
+                  Code
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"></path><path d="M7 7h10v10"></path></svg>
+                </a>
+              </div>
+            </div>
+            <h3 class="project-title">GoalRush</h3>
+            <p class="project-desc">
+              X Layer Build X Hackathon project: gamified football prediction platform combining a Uniswap V4 jackpot hook on OKX X Layer with live match feeds and leaderboards.
+            </p>
+            <ul class="tag-list" aria-label="Technologies used">
+              <li>React</li>
+              <li>Solidity</li>
+              <li>Uniswap V4</li>
+              <li>OKX X Layer</li>
+            </ul>
+          </article>
+
+          <!-- 6. Solchat -->
+          <article class="project-card" data-category="web3">
+            <div class="project-top">
+              <span class="project-kind">Solana Protocol</span>
+              <div class="project-links">
+                <a href="https://solchat.fun/" target="_blank" rel="noopener noreferrer" aria-label="Solchat Live Site">
+                  Live
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"></path><path d="M7 7h10v10"></path></svg>
+                </a>
+                <a href="https://github.com/habibixyz/solchat" target="_blank" rel="noopener noreferrer" aria-label="Solchat Source Code">
+                  Code
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"></path><path d="M7 7h10v10"></path></svg>
+                </a>
+              </div>
+            </div>
+            <h3 class="project-title">Solchat</h3>
+            <p class="project-desc">
+              Retro crypto chat and decentralized messaging protocol on Solana with wallet-based cryptographic identity, real-time messaging, and pay-to-talk tipping.
+            </p>
+            <ul class="tag-list" aria-label="Technologies used">
+              <li>TypeScript</li>
+              <li>Solana Web3</li>
+              <li>Supabase</li>
+            </ul>
+          </article>
+
+          <!-- 7. Noor Quran -->
+          <article class="project-card" data-category="ai culture">
+            <div class="project-top">
+              <span class="project-kind">AI Reader</span>
+              <div class="project-links">
+                <a href="https://pakquran.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Noor Quran Live Site">
+                  Live
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"></path><path d="M7 7h10v10"></path></svg>
+                </a>
+                <a href="https://github.com/habibixyz/noor-quran" target="_blank" rel="noopener noreferrer" aria-label="Noor Quran Source Code">
+                  Code
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"></path><path d="M7 7h10v10"></path></svg>
+                </a>
+              </div>
+            </div>
+            <h3 class="project-title">Noor Quran</h3>
+            <p class="project-desc">
+              Distraction-free Quran reading application featuring translation controls, audio recitation, and semantic AI search for exploring topics.
+            </p>
+            <ul class="tag-list" aria-label="Technologies used">
+              <li>TypeScript</li>
+              <li>React</li>
+              <li>AI Search</li>
+              <li>Web Audio</li>
+            </ul>
+          </article>
+
+          <!-- 8. Sacred Stories -->
+          <article class="project-card" data-category="culture">
+            <div class="project-top">
+              <span class="project-kind">Digital Sanctuary</span>
+              <div class="project-links">
+                <a href="https://sacred-story.netlify.app/" target="_blank" rel="noopener noreferrer" aria-label="Sacred Stories Live Site">
+                  Live
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"></path><path d="M7 7h10v10"></path></svg>
+                </a>
+                <a href="https://github.com/habibixyz/Sacred-Stories" target="_blank" rel="noopener noreferrer" aria-label="Sacred Stories Source Code">
+                  Code
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"></path><path d="M7 7h10v10"></path></svg>
+                </a>
+              </div>
+            </div>
+            <h3 class="project-title">Sacred Stories</h3>
+            <p class="project-desc">
+              A digital sanctuary for canonical Dharmic scriptures — including the Mahabharata, Ramayana, Puranas, and Upanishads — built for focused reading and study.
+            </p>
+            <ul class="tag-list" aria-label="Technologies used">
+              <li>JavaScript</li>
+              <li>HTML/CSS</li>
+              <li>Netlify</li>
+            </ul>
+          </article>
+
+          <!-- 9. ABSCONDED / VYRM Space -->
+          <article class="project-card" data-category="culture">
+            <div class="project-top">
+              <span class="project-kind">Writing &amp; Manuscripts</span>
+              <div class="project-links">
+                <a href="https://www.vyrm.space/" target="_blank" rel="noopener noreferrer" aria-label="VYRM Space Live Site">
+                  Live
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"></path><path d="M7 7h10v10"></path></svg>
+                </a>
+                <a href="https://github.com/habibixyz/Absconded" target="_blank" rel="noopener noreferrer" aria-label="Absconded Source Code">
+                  Code
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"></path><path d="M7 7h10v10"></path></svg>
+                </a>
+              </div>
+            </div>
+            <h3 class="project-title">ABSCONDED / vyrm.space</h3>
+            <p class="project-desc">
+              "A Builder's Evolution" — developer logs, essays, and manuscripts written in the hours between the life that was expected and the one being built.
+            </p>
+            <ul class="tag-list" aria-label="Technologies used">
+              <li>JavaScript</li>
+              <li>Essays</li>
+              <li>Publishing</li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="more-work-note">
+          <p>
+            More experiments on <a href="https://github.com/habibixyz?tab=repositories" target="_blank" rel="noopener noreferrer" class="inline-link">GitHub (25 repositories)</a> including <code>zec-whisper</code>, <code>One-Pixel-Bridge</code>, <code>Royal-Pop-Store-Locator</code>, and <code>glitch-fi</code>, plus digital art collections on <a href="https://objkt.com/users/tz2SF6mdtUdojQbNhYXgcBPNXC47BNsQx6RF" target="_blank" rel="noopener noreferrer" class="inline-link">OBJKT (Tezos)</a>.
+          </p>
         </div>
       </div>
     </section>
 
     <!-- Experience Section -->
-    <section id="experience" class="experience-section section-padding">
-      <div class="section-container">
-        <div class="section-header">
-          <span class="section-subtitle">WORK PATH</span>
-          <h2 class="section-title">Career Timeline</h2>
-          <p class="section-desc">My professional progression, spanning hands-on technical product development, Web3 systems, and operations management.</p>
+    <section id="experience" class="section border-top">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-eyebrow">Experience</p>
+            <h2 class="section-title">Engineering &amp; Operations Background</h2>
+          </div>
         </div>
 
-        <div class="timeline">
-          <!-- Timeline Item 1 -->
-          <div class="timeline-item glow-card">
-            <div class="timeline-badge"><i data-lucide="code"></i></div>
-            <div class="timeline-date">2024 - Present</div>
-            <div class="timeline-content">
-              <h3>Founder & Full-Stack Developer</h3>
-              <span class="timeline-org">Independent Projects (Web3, AI, E-Commerce)</span>
-              <p>Shipped multiple production applications from concept to market, managing design, development, and deployment. Built frontend and backend architectures, smart contracts, and real-time data sync. Iterating rapidly based on user feedback.</p>
-              <div class="timeline-highlights">
-                <span><i data-lucide="check-circle-2"></i> Engineered Solchat.fun & VYRM Space</span>
-                <span><i data-lucide="check-circle-2"></i> Created Noor Quran AI Reader & Sacred Stories</span>
-                <span><i data-lucide="check-circle-2"></i> Built e-commerce platform Mirha & Co</span>
-              </div>
+        <div class="experience-list">
+          <div class="exp-row">
+            <div class="exp-meta">
+              <span class="exp-date">2024 &mdash; Present</span>
+              <span class="exp-org">Mirha &amp; Co. &amp; Independent</span>
+            </div>
+            <div class="exp-body">
+              <h3 class="exp-role">Founder &amp; AI-Native Full-Stack Developer</h3>
+              <p class="exp-desc">
+                Building and shipping production software across e-commerce, AI agents, real-time intelligence, and Web3. End-to-end ownership from product architecture and UI design to backend APIs, smart contracts, and deployment.
+              </p>
             </div>
           </div>
 
-          <!-- Timeline Item 2 -->
-          <div class="timeline-item glow-card">
-            <div class="timeline-badge"><i data-lucide="search"></i></div>
-            <div class="timeline-date">2022 - Present</div>
-            <div class="timeline-content">
-              <h3>Independent Consultant</h3>
-              <span class="timeline-org">Web3 Ecosystems & Market Dynamics</span>
-              <p>Actively monitoring digital asset market trends, social media sentiment, and community engagement patterns across Web3 platforms. Developing analytical insights into digital product positioning, decentralized growth cycles, and online community behaviors.</p>
+          <div class="exp-row">
+            <div class="exp-meta">
+              <span class="exp-date">2022 &mdash; Present</span>
+              <span class="exp-org">Independent</span>
+            </div>
+            <div class="exp-body">
+              <h3 class="exp-role">Web3 Researcher &amp; Ecosystem Builder</h3>
+              <p class="exp-desc">
+                Analyzing digital asset market structure, on-chain coordination primitives, and community dynamics across Solana and EVM ecosystems while building crypto-native applications.
+              </p>
             </div>
           </div>
 
-          <!-- Timeline Item 3 -->
-          <div class="timeline-item glow-card">
-            <div class="timeline-badge"><i data-lucide="trending-up"></i></div>
-            <div class="timeline-date">2019 - 2022</div>
-            <div class="timeline-content">
-              <h3>Senior Executive – Sourcing & Brand Management</h3>
-              <span class="timeline-org">Nykaa Retail (Mumbai, India)</span>
-              <p>Managed category-wide sourcing and inventory planning for premium global beauty brands (MAC, Kama Ayurveda, Forest Essentials). Maintained fill rates above 95% through structured demand forecasting and replenishment strategy. Negotiated commercial terms and collaborated with warehousing, finance, and international customs teams to reduce stock imbalances.</p>
+          <div class="exp-row">
+            <div class="exp-meta">
+              <span class="exp-date">2019 &mdash; 2022</span>
+              <span class="exp-org">Nykaa Retail &middot; Mumbai</span>
+            </div>
+            <div class="exp-body">
+              <h3 class="exp-role">Senior Executive &mdash; Sourcing &amp; Brand Management</h3>
+              <p class="exp-desc">
+                Managed category-wide sourcing and inventory planning for global beauty brands including MAC, Kama Ayurveda, and Forest Essentials. Maintained fill rates above 95% through demand forecasting and replenishment planning, while negotiating commercial terms and coordinating across warehousing, finance, and international customs.
+              </p>
             </div>
           </div>
 
-          <!-- Timeline Item 4 -->
-          <div class="timeline-item glow-card">
-            <div class="timeline-badge"><i data-lucide="shopping-bag"></i></div>
-            <div class="timeline-date">2017 - 2019</div>
-            <div class="timeline-content">
-              <h3>Category Executive – Personal Care</h3>
-              <span class="timeline-org">VS Omnitrade India Pvt. Ltd.</span>
-              <p>Managed e-retail category operations using Vinculum ERP. Analyzed stock performance metrics to optimize replenishment schedules, maintain MBQ targets, and streamline coordination between warehouse hubs and brand partners.</p>
+          <div class="exp-row">
+            <div class="exp-meta">
+              <span class="exp-date">2017 &mdash; 2019</span>
+              <span class="exp-org">VS Omnitrade India Pvt. Ltd.</span>
+            </div>
+            <div class="exp-body">
+              <h3 class="exp-role">Category Executive &mdash; Personal Care</h3>
+              <p class="exp-desc">
+                Managed e-retail category operations in Vinculum ERP. Analyzed stock performance metrics to optimize replenishment schedules, maintain MBQ targets, and coordinate between warehouse hubs and brand partners.
+              </p>
             </div>
           </div>
 
-          <!-- Timeline Item 5 -->
-          <div class="timeline-item glow-card">
-            <div class="timeline-badge"><i data-lucide="briefcase"></i></div>
-            <div class="timeline-date">2013 - 2017</div>
-            <div class="timeline-content">
-              <h3>Prior Professional Experience</h3>
-              <span class="timeline-org">Damul Trading, Future Retail, Godrej Nature's Basket</span>
-              <p>Assisted Pan-India category operations, handled end-to-end purchase orders, coordinated logistics, and managed store inventories. Structured retail workflows, replenishment plans, and vendor coordination across domestic and international suppliers.</p>
+          <div class="exp-row">
+            <div class="exp-meta">
+              <span class="exp-date">2013 &mdash; 2017</span>
+              <span class="exp-org">Damul Trading, Future Retail, Godrej Nature's Basket</span>
+            </div>
+            <div class="exp-body">
+              <h3 class="exp-role">Retail &amp; Supply Chain Operations</h3>
+              <p class="exp-desc">
+                Supported Pan-India category operations, end-to-end purchase orders, logistics coordination, store inventory management, and domestic/international vendor workflows.
+              </p>
             </div>
           </div>
 
-          <!-- Timeline Item 6 -->
-          <div class="timeline-item glow-card">
-            <div class="timeline-badge"><i data-lucide="graduation-cap"></i></div>
-            <div class="timeline-date">2009 - 2012</div>
-            <div class="timeline-content">
-              <h3>Bachelor in Hospitality Management (BHM)</h3>
-              <span class="timeline-org">Anjuman-I-Islam's College of Hotel Management and Catering Technology (AIHMCT), Mumbai</span>
-              <p>Acquired strong foundational training in operations management, customer service excellence, and team coordination. Transitioned to supply chain planning and eventually to self-taught software engineering.</p>
+          <div class="exp-row">
+            <div class="exp-meta">
+              <span class="exp-date">2009 &mdash; 2012</span>
+              <span class="exp-org">AIHMCT &middot; Mumbai</span>
+            </div>
+            <div class="exp-body">
+              <h3 class="exp-role">Bachelor in Hospitality Management (BHM)</h3>
+              <p class="exp-desc">
+                Anjuman-I-Islam's College of Hotel Management and Catering Technology. Foundation in operations management, service execution, and team coordination before moving into supply chain and software engineering.
+              </p>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Projects Section -->
-    <section id="projects" class="projects-section section-padding">
-      <div class="section-container">
-        <div class="section-header">
-          <span class="section-subtitle">RECENT CREATIONS</span>
-          <h2 class="section-title">Featured Projects</h2>
-          <p class="section-desc">A curated showcase of libraries, on-chain networks, e-commerce storefronts, and digital art collections I've engineered.</p>
+    <!-- Tech Stack Section -->
+    <section id="stack" class="section border-top">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-eyebrow">Capabilities</p>
+            <h2 class="section-title">Tech Stack</h2>
+          </div>
         </div>
 
-        <div class="project-filters">
-          <button class="filter-btn active" data-filter="all" id="filter-btn-all">All</button>
-          <button class="filter-btn" data-filter="web3" id="filter-btn-web3">Web3 & Blockchain</button>
-          <button class="filter-btn" data-filter="ai" id="filter-btn-ai">AI & Libraries</button>
-          <button class="filter-btn" data-filter="web" id="filter-btn-web">E-Commerce & Literature</button>
-          <button class="filter-btn" data-filter="creative" id="filter-btn-creative">Creative Art</button>
-        </div>
-
-        <div class="projects-grid" id="projects-grid">
-          <!-- Project: GoalRush Hook & Football Engine -->
-          <div class="project-card glow-card" data-category="web3 ai" id="project-card-goalrush">
-            <div class="project-image">
-              <img src="/assets/project_trading-B97M3UpP.png" alt="GoalRush Swap & Jackpot dashboard">
-              <div class="project-overlay">
-                <a href="https://goalrush.fun" target="_blank" class="project-icon-link" aria-label="View Live Project"><i data-lucide="external-link"></i></a>
-                <a href="https://gitlab.com/tanizcoldz/goal-rush" target="_blank" class="project-icon-link" aria-label="View Hook & Frontend Code"><i data-lucide="gitlab"></i></a>
-                <a href="https://gitlab.com/tanizcoldz/goal-rush/-/tree/main/football-engine" target="_blank" class="project-icon-link" aria-label="View Football Engine Code"><i data-lucide="cpu"></i></a>
-              </div>
-            </div>
-            <div class="project-info">
-              <div class="project-tags">
-                <span class="tag">Solidity</span>
-                <span class="tag">Uniswap V4</span>
-                <span class="tag">Next.js</span>
-                <span class="tag">AI Agents</span>
-                <span class="tag">WebSockets</span>
-              </div>
-              <h3>GoalRush — Hook & Football Engine</h3>
-              <p>A Web3 & AI sports prediction ecosystem. Integrates a gamified Uniswap V4 prediction jackpot hook built on OKX X Layer with a real-time football intelligence server executing live data feeds, WebSocket communication, and AI-driven match insight agents.</p>
-              <div class="project-links-mobile">
-                <a href="https://goalrush.fun" target="_blank" class="mobile-project-link"><i data-lucide="external-link"></i> Live Site</a>
-                <a href="https://gitlab.com/tanizcoldz/goal-rush" target="_blank" class="mobile-project-link"><i data-lucide="gitlab"></i> Hook & Frontend</a>
-                <a href="https://gitlab.com/tanizcoldz/goal-rush/-/tree/main/football-engine" target="_blank" class="mobile-project-link"><i data-lucide="gitlab"></i> Football Engine</a>
-              </div>
-            </div>
+        <div class="stack-grid">
+          <div class="stack-card">
+            <h3 class="stack-title">Languages</h3>
+            <p class="stack-items">TypeScript, JavaScript (ES6+), Python, Solidity, HTML5, CSS3</p>
           </div>
-
-          <!-- Project 1: Solchat -->
-          <div class="project-card glow-card" data-category="web3" id="project-card-solchat">
-            <div class="project-image">
-              <img src="/assets/project_solchat-rRtCgxkj.png" alt="Solchat application preview">
-              <div class="project-overlay">
-                <a href="https://solchat.fun" target="_blank" class="project-icon-link" aria-label="View Live Project"><i data-lucide="external-link"></i></a>
-              </div>
-            </div>
-            <div class="project-info">
-              <div class="project-tags">
-                <span class="tag">React</span>
-                <span class="tag">Solana Web3</span>
-                <span class="tag">Supabase</span>
-              </div>
-              <h3>Solchat.fun</h3>
-              <p>Engineered a pay-to-talk global chat platform on Solana with real-time messaging, wallet-based identity integration, and Solana program interactions.</p>
-              <div class="project-links-mobile">
-                <a href="https://solchat.fun" target="_blank" class="mobile-project-link"><i data-lucide="external-link"></i> Live Site</a>
-              </div>
-            </div>
+          <div class="stack-card">
+            <h3 class="stack-title">Frontend &amp; UI</h3>
+            <p class="stack-items">Next.js, React, Tailwind CSS, Vite, Three.js, Responsive Design</p>
           </div>
-
-          <!-- Project 2: VYRM -->
-          <div class="project-card glow-card" data-category="web3" id="project-card-vyrm">
-            <div class="project-image">
-              <img src="/assets/project_vyrm-BSIeBikv.png" alt="VYRM Null Network visualization">
-              <div class="project-overlay">
-                <a href="https://vyrm.space" target="_blank" class="project-icon-link" aria-label="View Live Project"><i data-lucide="external-link"></i></a>
-              </div>
-            </div>
-            <div class="project-info">
-              <div class="project-tags">
-                <span class="tag">MegaETH</span>
-                <span class="tag">AI Agents</span>
-                <span class="tag">On-Chain Identity</span>
-              </div>
-              <h3>VYRM Space</h3>
-              <p>An experimental Web3-native ecosystem exploring AI agents, autonomous economies, on-chain identity systems, and emergent coordination primitives on MegaETH.</p>
-              <div class="project-links-mobile">
-                <a href="https://vyrm.space" target="_blank" class="mobile-project-link"><i data-lucide="external-link"></i> Live Site</a>
-              </div>
-            </div>
+          <div class="stack-card">
+            <h3 class="stack-title">Backend &amp; Data</h3>
+            <p class="stack-items">Node.js, Express, Supabase, PostgreSQL, Prisma, MongoDB, WebSockets</p>
           </div>
-
-          <!-- Project 3: Noor Quran -->
-          <div class="project-card glow-card" data-category="ai" id="project-card-quran">
-            <div class="project-image">
-              <img src="/assets/project_quran-CQm-uPf6.png" alt="Noor Quran web application mockup">
-              <div class="project-overlay">
-                <a href="https://quranonbase.vercel.app/" target="_blank" class="project-icon-link" aria-label="View Live Project"><i data-lucide="external-link"></i></a>
-              </div>
-            </div>
-            <div class="project-info">
-              <div class="project-tags">
-                <span class="tag">React</span>
-                <span class="tag">AI Semantic Search</span>
-                <span class="tag">Audio Recitations</span>
-              </div>
-              <h3>Noor Quran Reader</h3>
-              <p>An elegant, distraction-free reading experience with translation controls, audio recitation, and advanced semantic AI search to explore Quranic topics.</p>
-              <div class="project-links-mobile">
-                <a href="https://quranonbase.vercel.app/" target="_blank" class="mobile-project-link"><i data-lucide="external-link"></i> Live Site</a>
-              </div>
-            </div>
-          </div>
-
-          <!-- Project 4: Sacred Stories -->
-          <div class="project-card glow-card" data-category="web" id="project-card-story">
-            <div class="project-image">
-              <img src="/assets/project_story-DYINgNow.png" alt="Sacred Stories reading interface mockup">
-              <div class="project-overlay">
-                <a href="https://sacred-story.netlify.app/" target="_blank" class="project-icon-link" aria-label="View Live Project"><i data-lucide="external-link"></i></a>
-              </div>
-            </div>
-            <div class="project-info">
-              <div class="project-tags">
-                <span class="tag">HTML5/CSS3</span>
-                <span class="tag">Dharmic Literature</span>
-                <span class="tag">Sanctuary Reader</span>
-              </div>
-              <h3>Sacred Stories Library</h3>
-              <p>A digital sanctuary for ancient Dharmic scriptures. Featuring translations, Sanskrit verses, and premium reading configurations for unabridged scriptures like Mahabharata, Ramayana, and Vedas.</p>
-              <div class="project-links-mobile">
-                <a href="https://sacred-story.netlify.app/" target="_blank" class="mobile-project-link"><i data-lucide="external-link"></i> Live Site</a>
-              </div>
-            </div>
-          </div>
-
-          <!-- Project 5: ABSCONDED Book -->
-          <div class="project-card glow-card" data-category="web" id="project-card-absconded">
-            <div class="project-image">
-              <img src="/assets/project_absconded-CBk_28w-.png" alt="Absconded book cover and reader mockup">
-              <div class="project-overlay">
-                <a href="https://absconded.vercel.app/" target="_blank" class="project-icon-link" aria-label="View Live Project"><i data-lucide="external-link"></i></a>
-              </div>
-            </div>
-            <div class="project-info">
-              <div class="project-tags">
-                <span class="tag">Literature</span>
-                <span class="tag">Developer Biography</span>
-                <span class="tag">Web Design</span>
-              </div>
-              <h3>ABSCONDED</h3>
-              <p>A digital book charting "A Builder's Evolution" by Tanvir. Narrating lessons, development challenges, and growth experiences in the modern tech landscape.</p>
-              <div class="project-links-mobile">
-                <a href="https://absconded.vercel.app/" target="_blank" class="mobile-project-link"><i data-lucide="external-link"></i> Read Book</a>
-              </div>
-            </div>
-          </div>
-
-          <!-- Project 6: Mirha & Co -->
-          <div class="project-card glow-card" data-category="web" id="project-card-mirha">
-            <div class="project-image">
-              <img src="/assets/project_mirha-Dlu8orGe.png" alt="Mirha & Co e-commerce storefront mockup">
-              <div class="project-overlay">
-                <a href="https://www.mirhaandco.com" target="_blank" class="project-icon-link" aria-label="View Live Project"><i data-lucide="external-link"></i></a>
-              </div>
-            </div>
-            <div class="project-info">
-              <div class="project-tags">
-                <span class="tag">E-Commerce</span>
-                <span class="tag">Next.js Shop</span>
-                <span class="tag">Wellness & Beauty</span>
-              </div>
-              <h3>Mirha & Co. Shop</h3>
-              <p>A premium online shopping platform for beauty and wellness, custom built to showcase organic products with natural minimalist branding.</p>
-              <div class="project-links-mobile">
-                <a href="https://www.mirhaandco.com" target="_blank" class="mobile-project-link"><i data-lucide="external-link"></i> Live Shop</a>
-              </div>
-            </div>
-          </div>
-
-          <!-- Project 7: iMGYNARYARTT Collections -->
-          <div class="project-card glow-card" data-category="creative" id="project-card-art">
-            <div class="project-image">
-              <img src="/assets/project_art-BvhGfFq4.png" alt="Psychedelic digital art piece preview">
-              <div class="project-overlay">
-                <a href="https://objkt.com/users/tz2SF6mdtUdojQbNhYXgcBPNXC47BNsQx6RF" target="_blank" class="project-icon-link" aria-label="View OBJKT Collection"><i data-lucide="external-link"></i></a>
-              </div>
-            </div>
-            <div class="project-info">
-              <div class="project-tags">
-                <span class="tag">NFT Editions</span>
-                <span class="tag">Zora</span>
-                <span class="tag">OBJKT Art</span>
-              </div>
-              <h3>iMGYNARYARTT Artworks</h3>
-              <p>Psychedelic digital artworks exploring deep surreal patterns, fractal portals, and spiritual imagery minted as digital collectibles across Zora, Foundation, and Tezos via OBJKT.</p>
-              <div class="project-links-mobile">
-                <a href="https://objkt.com/users/tz2SF6mdtUdojQbNhYXgcBPNXC47BNsQx6RF" target="_blank" class="mobile-project-link"><i data-lucide="external-link"></i> OBJKT Art</a>
-              </div>
-            </div>
+          <div class="stack-card">
+            <h3 class="stack-title">AI &amp; Web3</h3>
+            <p class="stack-items">OpenAI, Gemini, Claude, RAG, AI Agents, Solana Web3.js, EVM, Uniswap V4</p>
           </div>
         </div>
       </div>
     </section>
 
     <!-- Contact Section -->
-    <section id="contact" class="contact-section section-padding">
-      <div class="section-container">
-        <div class="section-header">
-          <span class="section-subtitle">GET IN TOUCH</span>
-          <h2 class="section-title">Let's Connect</h2>
-          <p class="section-desc">Have an interesting project, Web3 integration, or collaborative opportunity? Reach out directly via email or follow my social channels.</p>
-        </div>
-
-        <div class="contact-wrapper">
-          <div class="contact-methods">
-            <div class="contact-method-card glow-card">
-              <div class="method-icon">
-                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-mail"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
-              </div>
-              <div class="method-details">
-                <h4>Email</h4>
-                <a href="mailto:tanizcoldz@gmail.com">tanizcoldz@gmail.com</a>
-              </div>
-            </div>
-
-            <div class="contact-method-card glow-card">
-              <div class="method-icon">
-                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-linkedin"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
-              </div>
-              <div class="method-details">
-                <h4>LinkedIn</h4>
-                <a href="https://www.linkedin.com/in/tanvir-khan-849b003a6/" target="_blank">tanvir-khan-849b003a6</a>
-              </div>
-            </div>
-
-            <div class="contact-method-card glow-card">
-              <div class="method-icon">
-                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-gitlab"><path d="m22 13.29-3.33-10a.42.42 0 0 0-.14-.18.38.38 0 0 0-.22-.1.39.39 0 0 0-.23.07.42.42 0 0 0-.14.18l-2.26 6.67H8.32L6.06 3.29a.42.42 0 0 0-.14-.18.38.38 0 0 0-.22-.1.39.39 0 0 0-.23.07.42.42 0 0 0-.14.18l-3.33 10a.37.37 0 0 0 .07.38l7.58 5.53a.4.4 0 0 0 .44 0l7.58-5.53a.37.37 0 0 0 .07-.38Z"/></svg>
-              </div>
-              <div class="method-details">
-                <h4>GitLab <span style="font-size: 0.7rem; padding: 2px 6px; background: rgba(16, 185, 129, 0.15); color: #10b981; border: 1px solid rgba(16, 185, 129, 0.3); border-radius: 4px; margin-left: 6px;">Active</span></h4>
-                <a href="https://gitlab.com/tanizcoldz" target="_blank">gitlab.com/tanizcoldz</a>
-              </div>
-            </div>
-
-            <div class="contact-method-card glow-card" style="opacity: 0.75;">
-              <div class="method-icon">
-                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-github"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
-              </div>
-              <div class="method-details">
-                <h4>GitHub <span style="font-size: 0.7rem; padding: 2px 6px; background: rgba(239, 68, 68, 0.15); color: #ef4444; border: 1px solid rgba(239, 68, 68, 0.3); border-radius: 4px; margin-left: 6px;">Flagged</span></h4>
-                <a href="https://github.com/habibixyz" target="_blank" style="text-decoration: line-through;">github.com/habibixyz</a>
-              </div>
-            </div>
-
-            <div class="contact-method-card glow-card">
-              <div class="method-icon">
-                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-globe"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg>
-              </div>
-              <div class="method-details">
-                <h4>Location</h4>
-                <p>Mumbai, India (Open to Remote)</p>
-              </div>
-            </div>
-          </div>
-
-          <div class="social-links-container">
-            <h3>Social Networks & Platforms</h3>
-            <div class="social-icons">
-              <a href="https://x.com/Ritmir11" target="_blank" class="social-btn" aria-label="Twitter">
-                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-twitter"><path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z"/></svg>
-              </a>
-              <a href="https://gitlab.com/tanizcoldz" target="_blank" class="social-btn" aria-label="GitLab">
-                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-gitlab"><path d="m22 13.29-3.33-10a.42.42 0 0 0-.14-.18.38.38 0 0 0-.22-.1.39.39 0 0 0-.23.07.42.42 0 0 0-.14.18l-2.26 6.67H8.32L6.06 3.29a.42.42 0 0 0-.14-.18.38.38 0 0 0-.22-.1.39.39 0 0 0-.23.07.42.42 0 0 0-.14.18l-3.33 10a.37.37 0 0 0 .07.38l7.58 5.53a.4.4 0 0 0 .44 0l7.58-5.53a.37.37 0 0 0 .07-.38Z"/></svg>
-              </a>
-              <a href="https://github.com/habibixyz" target="_blank" class="social-btn" aria-label="GitHub">
-                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-github"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
-              </a>
-              <a href="https://www.linkedin.com/in/tanvir-khan-849b003a6/" target="_blank" class="social-btn" aria-label="LinkedIn">
-                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-linkedin"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
-              </a>
-              <a href="https://youtube.com/channel/UCFaxUxBajWCZH05aGV6bhow" target="_blank" class="social-btn" aria-label="YouTube">
-                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-youtube"><path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17z"/><path d="m10 15 5-3-5-3z"/></svg>
-              </a>
-            </div>
+    <section id="contact" class="section border-top">
+      <div class="container contact-grid">
+        <div>
+          <p class="section-eyebrow">Contact</p>
+          <h2 class="section-title">Let's build something real.</h2>
+          <p class="contact-desc">
+            Available for full-stack engineering roles, AI product builds, and Web3 collaborations. Based in Mumbai, India &mdash; working with teams worldwide.
+          </p>
+          <div class="contact-email-row">
+            <a href="mailto:tanizcoldz@gmail.com" class="btn btn-primary">tanizcoldz@gmail.com</a>
+            <button type="button" class="btn btn-secondary" id="copy-email-btn" data-email="tanizcoldz@gmail.com">
+              Copy Email
+            </button>
           </div>
         </div>
+
+        <ul class="contact-links">
+          <li>
+            <a href="https://github.com/habibixyz" target="_blank" rel="noopener noreferrer">
+              <span>GitHub</span>
+              <span class="link-handle">github.com/habibixyz</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://www.linkedin.com/in/tanvir-khan-849b003a6/" target="_blank" rel="noopener noreferrer">
+              <span>LinkedIn</span>
+              <span class="link-handle">tanvir-khan-849b003a6</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://x.com/Ritmir11" target="_blank" rel="noopener noreferrer">
+              <span>X (Twitter)</span>
+              <span class="link-handle">@Ritmir11</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://www.vyrm.space/" target="_blank" rel="noopener noreferrer">
+              <span>Writing</span>
+              <span class="link-handle">vyrm.space</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://www.mirhaandco.com/" target="_blank" rel="noopener noreferrer">
+              <span>Venture</span>
+              <span class="link-handle">mirhaandco.com</span>
+            </a>
+          </li>
+        </ul>
       </div>
     </section>
   </main>
 
-  <footer>
-    <div class="footer-container">
-      <p class="copyright">&copy; 2026 Tanvir Khan. All rights reserved.</p>
-      <p class="footer-design">Designed & Built with <i data-lucide="heart" class="heart-icon"></i> and Vanilla Tech Stack</p>
+  <footer class="site-footer border-top">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year">2026</span> Tanvir Khan</p>
+      <p class="footer-note">Mumbai, India</p>
     </div>
   </footer>
 
-  <!-- Scripts -->
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 </body>
 </html>
