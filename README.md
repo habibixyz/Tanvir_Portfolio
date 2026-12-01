@@ -1,71 +1,55 @@
-# Tanvir Khan | Web3, Full-Stack & AI Developer Portfolio
+# Tanvir Khan — Portfolio
 
-Welcome to my personal developer repository! This space showcases my active software projects, decentralized protocols, real-time engines, and digital art creations.
+Minimalist personal portfolio for **Tanvir Khan** (`@habibixyz`) — AI-Native Full-Stack Developer & Founder at [Mirha & Co.](https://www.mirhaandco.com/), based in Mumbai, India.
 
----
-
-## 🛠️ Tech Stack & Expertise
-
-- **Frontend**: React, Next.js, ES6 JavaScript, HTML5/CSS3, TypeScript, TailwindCSS, Three.js
-- **Web3 & DeFi**: Solidity, Uniswap V4 Hooks, OKX X Layer, MegaETH networks, Solana Integration, WebSockets, Ethers.js
-- **Backend & DB**: Node.js, Express, Socket.IO, Redis, PostgreSQL, Prisma ORM, MongoDB, Supabase
-- **AI Stack**: AI Agents, LLM pipelines (Gemini, Llama), workflows (Claude, Gemini, Antigravity AI)
-- **Creative & Design**: Surrealist Digital Art, Interface Motion Design, Branding & UX
+Built with vanilla HTML, CSS, JavaScript, and Vite — responsive across desktop, laptop, tablet, and mobile.
 
 ---
 
-## 🚀 Featured Projects
+## Featured Projects
 
-### 1. GoalRush Ecosystem (Hook & Football Engine)
-* **Description**: A Web3 & AI sports prediction ecosystem. Features a gamified Uniswap V4 swap fee rebate/jackpot hook custom-built for the OKX X Layer, backed by a real-time football intelligence engine powered by live data feeds, WebSockets, and AI tactical match insights.
-* **Stack**: Solidity, Uniswap V4, Hardhat, React, Next.js, Node.js, PostgreSQL, Socket.IO, AI Agents
-* **Links**: 
-  - [Live dApp Demo](https://goalrush.fun)
-  - [GitLab Hook & Frontend Code](https://gitlab.com/tanizcoldz/goal-rush)
-  - [GitLab Football Engine Code](https://gitlab.com/tanizcoldz/goal-rush/-/tree/main/football-engine)
+- **[Mirha & Co.](https://www.mirhaandco.com/)** ([GitHub](https://github.com/habibixyz/mirha-and-co)) — AI-powered beauty and wellness platform focused on personalized skincare education, dynamic product discovery, and algorithmic recommendations (`Next.js`, `TypeScript`, `Supabase`, `AI APIs`).
+- **[Trinity World News](https://trinity-news.vercel.app)** ([GitHub](https://github.com/habibixyz/trinity-news)) — Real-time AI-powered global news intelligence cockpit with 3D globe visualization, market feeds, live radio streams, and automated synthesis (`JavaScript`, `Three.js`, `AI Copilot`).
+- **[Barakah AI Agent](https://github.com/habibixyz/barakah-ai-agent)** — Autonomous food surplus logistics and redistribution AI agent for Dubai, aligned with Ne'ma 2030 and Dubai Municipality Food Code §3.4.
+- **[Pact Protocol](https://github.com/habibixyz/Pact-Protocol)** — Decentralized service discovery, escrow locking, and SLA slashing primitives for autonomous AI agents (`TypeScript`, `Web3`).
+- **[GoalRush](https://goalrush.fun/)** ([GitHub](https://github.com/habibixyz/Goal-Rush)) — X Layer Build X Hackathon project: gamified football prediction platform combining a Uniswap V4 jackpot hook on OKX X Layer with live match feeds (`React`, `Solidity`, `Uniswap V4`, `OKX X Layer`).
+- **[Solchat](https://solchat.fun/)** ([GitHub](https://github.com/habibixyz/solchat)) — Decentralized messaging protocol on Solana with wallet-based cryptographic identity, real-time messaging, and tipping (`TypeScript`, `Solana Web3`, `Supabase`).
+- **[Noor Quran](https://pakquran.vercel.app/)** ([GitHub](https://github.com/habibixyz/noor-quran)) — Distraction-free Quran reader with translation controls, audio recitation, and semantic AI search (`TypeScript`, `React`, `AI Search`).
+- **[Sacred Stories](https://sacred-story.netlify.app/)** ([GitHub](https://github.com/habibixyz/Sacred-Stories)) — Digital sanctuary for canonical Dharmic scriptures (Mahabharata, Ramayana, Puranas, Upanishads) (`JavaScript`, `HTML/CSS`, `Netlify`).
+- **[ABSCONDED / vyrm.space](https://www.vyrm.space/)** ([GitHub](https://github.com/habibixyz/Absconded)) — *"A Builder's Evolution"* — developer logs, essays, and manuscripts (`JavaScript`).
 
-### 2. Solchat.fun
-* **Description**: A pay-to-talk global chat platform on Solana with real-time messaging, wallet-based identity integration, and Solana program interactions.
-* **Stack**: React, Solana Web3.js, Supabase, Tailwind CSS
-* **Links**:
-  - [Live Web Platform](https://solchat.fun)
-
-### 3. VYRM (Null Network)
-* **Description**: An experimental Web3-native ecosystem exploring AI agents, autonomous economies, on-chain identity systems, and emergent coordination primitives on MegaETH.
-* **Stack**: React, MegaETH SDK, Node.js, AI Agents
-* **Links**:
-  - [Live Site](https://vyrm.space)
-
-### 4. Noor Quran Reader
-* **Description**: An elegant, distraction-free reading experience with translation controls, audio recitation, and advanced semantic AI search to explore Quranic topics.
-* **Stack**: React, Tailwind CSS, AI Semantic Search Embeddings, Web Audio
-* **Links**:
-  - [Live Reader App](https://quranonbase.vercel.app/)
-
-### 5. Sacred Stories
-* **Description**: An unabridged digital sanctuary for classical Dharmic scriptures (Mahabharata, Ramayana, Puranas, Upanishads) with optimized indexing.
-* **Stack**: React, Tailwind CSS, Netlify Hosting
-* **Links**:
-  - [Live Library App](https://sacred-story.netlify.app/)
-
-### 6. ABSCONDED Book
-* **Description**: 'A Builder's Evolution' — developer logs, essays, and philosophy book.
-* **Stack**: Next.js, Markdown
-* **Links**:
-  - [Live Book Reader](https://absconded.vercel.app/)
-
-### 7. Mirha & Co. Shop
-* **Description**: E-commerce wellness storefront displaying organic products with integrated cart and checkouts.
-* **Stack**: React, Tailwind CSS, Stripe Payments
-* **Links**:
-  - [Live Storefront](https://www.mirhaandco.com)
+More repositories on [github.com/habibixyz](https://github.com/habibixyz?tab=repositories) and digital art collections on [OBJKT (Tezos)](https://objkt.com/users/tz2SF6mdtUdojQbNhYXgcBPNXC47BNsQx6RF).
 
 ---
 
-## 📬 Contact & Networks
+## Tech Stack
 
-* **GitLab (Active)**: [gitlab.com/tanizcoldz](https://gitlab.com/tanizcoldz) (Use this for active repositories)
-* **GitHub (Flagged)**: ~~[github.com/habibixyz](https://github.com/habibixyz)~~ (GitHub profile is flagged, repositories are migrated here)
-* **Email**: [tanizcoldz@gmail.com](mailto:tanizcoldz@gmail.com)
-* **LinkedIn**: [linkedin.com/in/tanvir-khan](https://www.linkedin.com/in/tanvir-khan-849b003a6/)
-* **Twitter/X**: [x.com/Ritmir11](https://x.com/Ritmir11)
+- **Languages**: TypeScript, JavaScript (ES6+), Python, Solidity, HTML5, CSS3
+- **Frontend & UI**: Next.js, React, Tailwind CSS, Vite, Three.js
+- **Backend & Data**: Node.js, Express, Supabase, PostgreSQL, Prisma, MongoDB, WebSockets
+- **AI & Web3**: OpenAI, Gemini, Claude, RAG, AI Agents, Solana Web3.js, EVM, Uniswap V4
+
+---
+
+## Local Development
+
+```bash
+npm install
+npm run dev
+```
+
+Build for production:
+
+```bash
+npm run build
+```
+
+---
+
+## Contact
+
+- **Email**: [tanizcoldz@gmail.com](mailto:tanizcoldz@gmail.com)
+- **GitHub**: [github.com/habibixyz](https://github.com/habibixyz)
+- **LinkedIn**: [linkedin.com/in/tanvir-khan-849b003a6](https://www.linkedin.com/in/tanvir-khan-849b003a6/)
+- **X (Twitter)**: [x.com/Ritmir11](https://x.com/Ritmir11)
+- **Writing**: [vyrm.space](https://www.vyrm.space/)
